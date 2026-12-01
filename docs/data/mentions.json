@@ -3,18 +3,18 @@
     {
       "name": "費城半導體指數",
       "ticker": "^SOX",
-      "count": 249,
+      "count": 250,
       "bullish": 108,
-      "bearish": 69,
+      "bearish": 70,
       "neutral": 72
     },
     {
       "name": "NVIDIA",
       "ticker": "NVDA",
-      "count": 248,
+      "count": 249,
       "bullish": 139,
       "bearish": 13,
-      "neutral": 96
+      "neutral": 97
     },
     {
       "name": "台積電",
@@ -35,26 +35,34 @@
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "count": 191,
+      "count": 192,
       "bullish": 65,
       "bearish": 29,
-      "neutral": 97
+      "neutral": 98
     },
     {
       "name": "Meta",
       "ticker": "META",
-      "count": 174,
+      "count": 175,
       "bullish": 49,
       "bearish": 20,
-      "neutral": 105
+      "neutral": 106
     },
     {
       "name": "美光",
       "ticker": "MU",
-      "count": 147,
+      "count": 148,
       "bullish": 69,
       "bearish": 15,
-      "neutral": 63
+      "neutral": 64
+    },
+    {
+      "name": "OpenAI",
+      "ticker": null,
+      "count": 139,
+      "bullish": 17,
+      "bearish": 9,
+      "neutral": 113
     },
     {
       "name": "AMD",
@@ -63,14 +71,6 @@
       "bullish": 51,
       "bearish": 6,
       "neutral": 82
-    },
-    {
-      "name": "OpenAI",
-      "ticker": null,
-      "count": 138,
-      "bullish": 17,
-      "bearish": 9,
-      "neutral": 112
     },
     {
       "name": "Google",
@@ -211,10 +211,18 @@
     {
       "name": "Marvell",
       "ticker": "MRVL",
-      "count": 57,
+      "count": 58,
       "bullish": 26,
-      "bearish": 3,
+      "bearish": 4,
       "neutral": 28
+    },
+    {
+      "name": "CoreWeave",
+      "ticker": "CRWV",
+      "count": 54,
+      "bullish": 13,
+      "bearish": 22,
+      "neutral": 19
     },
     {
       "name": "Apple",
@@ -223,14 +231,6 @@
       "bullish": 14,
       "bearish": 3,
       "neutral": 37
-    },
-    {
-      "name": "CoreWeave",
-      "ticker": "CRWV",
-      "count": 53,
-      "bullish": 13,
-      "bearish": 22,
-      "neutral": 18
     },
     {
       "name": "比特幣",
@@ -266,18 +266,18 @@
     },
     {
       "name": "納斯達克",
-      "ticker": "NDX",
-      "count": 43,
+      "ticker": "^IXIC",
+      "count": 44,
       "bullish": 19,
       "bearish": 6,
-      "neutral": 18
+      "neutral": 19
     },
     {
       "name": "Lumentum",
       "ticker": "LITE",
-      "count": 43,
+      "count": 44,
       "bullish": 29,
-      "bearish": 1,
+      "bearish": 2,
       "neutral": 13
     },
     {
@@ -321,20 +321,20 @@
       "neutral": 16
     },
     {
+      "name": "道瓊",
+      "ticker": "^DJI",
+      "count": 37,
+      "bullish": 7,
+      "bearish": 3,
+      "neutral": 27
+    },
+    {
       "name": "納斯達克指數",
       "ticker": "NDX",
       "count": 37,
       "bullish": 11,
       "bearish": 9,
       "neutral": 17
-    },
-    {
-      "name": "道瓊",
-      "ticker": "DJI",
-      "count": 36,
-      "bullish": 7,
-      "bearish": 3,
-      "neutral": 26
     },
     {
       "name": "英特爾",
@@ -347,9 +347,9 @@
     {
       "name": "Sandisk",
       "ticker": "SNDK",
-      "count": 32,
+      "count": 33,
       "bullish": 13,
-      "bearish": 8,
+      "bearish": 9,
       "neutral": 11
     },
     {
@@ -473,6 +473,14 @@
       "neutral": 10
     },
     {
+      "name": "阿里巴巴",
+      "ticker": "BABA",
+      "count": 22,
+      "bullish": 2,
+      "bearish": 2,
+      "neutral": 18
+    },
+    {
       "name": "CrowdStrike",
       "ticker": "CRWD",
       "count": 22,
@@ -489,20 +497,20 @@
       "neutral": 9
     },
     {
-      "name": "阿里巴巴",
-      "ticker": "BABA",
-      "count": 21,
-      "bullish": 2,
-      "bearish": 2,
-      "neutral": 17
-    },
-    {
       "name": "國巨",
       "ticker": "2327",
       "count": 21,
       "bullish": 11,
       "bearish": 3,
       "neutral": 7
+    },
+    {
+      "name": "ASML",
+      "ticker": "ASML",
+      "count": 21,
+      "bullish": 11,
+      "bearish": 2,
+      "neutral": 8
     },
     {
       "name": "納斯達克100指數",
@@ -537,14 +545,6 @@
       "neutral": 11
     },
     {
-      "name": "ASML",
-      "ticker": "ASML",
-      "count": 20,
-      "bullish": 11,
-      "bearish": 2,
-      "neutral": 7
-    },
-    {
       "name": "ARM",
       "ticker": "ARM",
       "count": 19,
@@ -575,6 +575,14 @@
       "bullish": 7,
       "bearish": 7,
       "neutral": 4
+    },
+    {
+      "name": "戴爾",
+      "ticker": "DELL",
+      "count": 17,
+      "bullish": 8,
+      "bearish": 1,
+      "neutral": 8
     },
     {
       "name": "三星電子",
@@ -609,6 +617,14 @@
       "neutral": 11
     },
     {
+      "name": "軟銀",
+      "ticker": "9984",
+      "count": 16,
+      "bullish": 1,
+      "bearish": 10,
+      "neutral": 5
+    },
+    {
       "name": "超微",
       "ticker": "AMD",
       "count": 16,
@@ -617,28 +633,12 @@
       "neutral": 10
     },
     {
-      "name": "戴爾",
-      "ticker": "DELL",
-      "count": 16,
-      "bullish": 8,
-      "bearish": 0,
-      "neutral": 8
-    },
-    {
       "name": "Western Digital",
       "ticker": "WDC",
       "count": 16,
       "bullish": 2,
       "bearish": 2,
       "neutral": 12
-    },
-    {
-      "name": "軟銀",
-      "ticker": "9984",
-      "count": 15,
-      "bullish": 1,
-      "bearish": 10,
-      "neutral": 4
     },
     {
       "name": "西德州原油",
@@ -663,6 +663,14 @@
       "bullish": 14,
       "bearish": 0,
       "neutral": 1
+    },
+    {
+      "name": "美超微",
+      "ticker": "SMCI",
+      "count": 14,
+      "bullish": 3,
+      "bearish": 6,
+      "neutral": 5
     },
     {
       "name": "科林研發",
@@ -695,14 +703,6 @@
       "bullish": 1,
       "bearish": 2,
       "neutral": 10
-    },
-    {
-      "name": "美超微",
-      "ticker": "SMCI",
-      "count": 13,
-      "bullish": 3,
-      "bearish": 5,
-      "neutral": 5
     },
     {
       "name": "Uber",
@@ -1185,6 +1185,14 @@
       "neutral": 5
     },
     {
+      "name": "華為",
+      "ticker": null,
+      "count": 6,
+      "bullish": 2,
+      "bearish": 0,
+      "neutral": 4
+    },
+    {
       "name": "華新科",
       "ticker": "2492",
       "count": 6,
@@ -1215,6 +1223,14 @@
       "bullish": 0,
       "bearish": 6,
       "neutral": 0
+    },
+    {
+      "name": "百度",
+      "ticker": "BIDU",
+      "count": 6,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 6
     },
     {
       "name": "海力士",
@@ -1385,14 +1401,6 @@
       "neutral": 4
     },
     {
-      "name": "華為",
-      "ticker": null,
-      "count": 5,
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 4
-    },
-    {
       "name": "英飛凌",
       "ticker": "IFX",
       "count": 5,
@@ -1415,14 +1423,6 @@
       "bullish": 3,
       "bearish": 1,
       "neutral": 1
-    },
-    {
-      "name": "百度",
-      "ticker": "BIDU",
-      "count": 5,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 5
     },
     {
       "name": "景碩",
@@ -2953,6 +2953,14 @@
       "neutral": 0
     },
     {
+      "name": "海光",
+      "ticker": "688041",
+      "count": 2,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 2
+    },
+    {
       "name": "洛克希德馬丁",
       "ticker": "LMT",
       "count": 2,
@@ -3083,6 +3091,14 @@
     {
       "name": "寧德時代",
       "ticker": "300750.SZ",
+      "count": 2,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 2
+    },
+    {
+      "name": "寒武紀",
+      "ticker": "688256",
       "count": 2,
       "bullish": 0,
       "bearish": 0,
@@ -5449,14 +5465,6 @@
       "neutral": 1
     },
     {
-      "name": "海光",
-      "ticker": "688041",
-      "count": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1
-    },
-    {
       "name": "洛克希德·馬丁",
       "ticker": "LMT",
       "count": 1,
@@ -5643,6 +5651,14 @@
     {
       "name": "標普500資訊科技指數",
       "ticker": null,
+      "count": 1,
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0
+    },
+    {
+      "name": "標普500等權ETF",
+      "ticker": "RSP",
       "count": 1,
       "bullish": 1,
       "bearish": 0,
@@ -6347,14 +6363,6 @@
     {
       "name": "寶佳",
       "ticker": null,
-      "count": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1
-    },
-    {
-      "name": "寒武紀",
-      "ticker": "688256",
       "count": 1,
       "bullish": 0,
       "bearish": 0,
@@ -10620,15 +10628,15 @@
   "industries": [
     {
       "name": "AI",
-      "count": 379
+      "count": 380
     },
     {
       "name": "半導體",
-      "count": 348
+      "count": 349
     },
     {
       "name": "美股",
-      "count": 254
+      "count": 255
     },
     {
       "name": "台股",
@@ -16605,6 +16613,37 @@
         "台股加權指數"
       ]
     },
+    "acf1fFhWSkQ": {
+      "industries": [
+        "美股",
+        "半導體",
+        "AI"
+      ],
+      "mentions": [
+        "納斯達克",
+        "S&P 500",
+        "道瓊",
+        "費城半導體指數",
+        "標普500等權ETF",
+        "NVIDIA",
+        "Sandisk",
+        "Lumentum",
+        "美超微",
+        "Marvell",
+        "戴爾",
+        "美光",
+        "CoreWeave",
+        "Meta",
+        "ASML",
+        "華為",
+        "阿里巴巴",
+        "寒武紀",
+        "百度",
+        "海光",
+        "軟銀",
+        "OpenAI"
+      ]
+    },
     "ag-5hqHbqZo": {
       "industries": [
         "半導體",
@@ -22258,5 +22297,5 @@
       "mentions": []
     }
   },
-  "generated_at": "2026-11-30T16:06:53"
+  "generated_at": "2026-12-01T14:07:31"
 }
