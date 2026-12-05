@@ -111,12 +111,23 @@ def _get_whisper_model():
     return _whisper_model
 
 
+# YouTube player clients to try in order. Which one works shifts as YouTube
+# changes things: in 2026-12 the pinned android client intermittently had every
+# audio URL stripped (SABR experiment, yt-dlp/yt-dlp#12482), while yt-dlp
+# 2026.11's default cascade downloaded cleanly. Keep android as a fallback.
+_YTDLP_CLIENT_ATTEMPTS = (
+    {},
+    {"extractor_args": {"youtube": {"player_client": ["android"]}}},
+)
+
+
 def _download_audio(video_id: str, output_dir: Path) -> Path:
     """Download one YouTube audio stream for local Whisper transcription."""
     from yt_dlp import YoutubeDL
+    from yt_dlp.utils import DownloadError
 
     output_dir.mkdir(parents=True, exist_ok=True)
-    options = {
+    base_options = {
         "format": "bestaudio/best",
         "outtmpl": str(output_dir / "%(id)s.%(ext)s"),
         "noplaylist": True,
@@ -124,21 +135,20 @@ def _download_audio(video_id: str, output_dir: Path) -> Path:
         "no_warnings": True,
         "socket_timeout": 30,
         "retries": 1,
-        # yt-dlp's default client cascade (tv_downgraded, web, ...) currently
-        # either fails signature decryption ("The page needs to be reloaded.")
-        # or 403s on the actual download for this project's videos.
-        # android is the client verified to extract *and* download cleanly.
-        # https://github.com/yt-dlp/yt-dlp/issues/17389
-        "extractor_args": {
-            "youtube": {"player_client": ["android"]},
-        },
     }
-    with YoutubeDL(options) as ydl:
-        info = ydl.extract_info(
-            f"https://www.youtube.com/watch?v={video_id}",
-            download=True,
-        )
-        audio_path = Path(ydl.prepare_filename(info))
+    for index, client_args in enumerate(_YTDLP_CLIENT_ATTEMPTS):
+        try:
+            with YoutubeDL({**base_options, **client_args}) as ydl:
+                info = ydl.extract_info(
+                    f"https://www.youtube.com/watch?v={video_id}",
+                    download=True,
+                )
+                audio_path = Path(ydl.prepare_filename(info))
+            break
+        except DownloadError as exc:
+            if index == len(_YTDLP_CLIENT_ATTEMPTS) - 1:
+                raise
+            print(f"  yt-dlp 失敗（{client_args or '預設 client'}），換下一個 client：{exc}")
     if audio_path.exists():
         return audio_path
 
