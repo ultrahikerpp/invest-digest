@@ -1,20 +1,20 @@
 {
   "trending": [
     {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "count": 257,
+      "bullish": 144,
+      "bearish": 13,
+      "neutral": 100
+    },
+    {
       "name": "費城半導體指數",
       "ticker": "^SOX",
       "count": 256,
       "bullish": 111,
       "bearish": 71,
       "neutral": 74
-    },
-    {
-      "name": "NVIDIA",
-      "ticker": "NVDA",
-      "count": 256,
-      "bullish": 144,
-      "bearish": 13,
-      "neutral": 99
     },
     {
       "name": "台積電",
@@ -57,52 +57,52 @@
       "neutral": 66
     },
     {
-      "name": "AMD",
-      "ticker": "AMD",
-      "count": 142,
-      "bullish": 53,
-      "bearish": 7,
-      "neutral": 82
-    },
-    {
       "name": "OpenAI",
       "ticker": null,
-      "count": 141,
+      "count": 143,
       "bullish": 19,
       "bearish": 9,
-      "neutral": 113
+      "neutral": 115
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "count": 143,
+      "bullish": 53,
+      "bearish": 7,
+      "neutral": 83
     },
     {
       "name": "Google",
       "ticker": "GOOGL",
-      "count": 138,
+      "count": 139,
       "bullish": 40,
       "bearish": 6,
-      "neutral": 92
+      "neutral": 93
     },
     {
       "name": "微軟",
       "ticker": "MSFT",
-      "count": 131,
+      "count": 132,
       "bullish": 52,
       "bearish": 6,
-      "neutral": 73
+      "neutral": 74
     },
     {
       "name": "Anthropic",
       "ticker": "ANT",
-      "count": 128,
+      "count": 130,
       "bullish": 33,
       "bearish": 7,
-      "neutral": 88
+      "neutral": 90
     },
     {
       "name": "SpaceX",
       "ticker": "SPCX",
-      "count": 104,
+      "count": 105,
       "bullish": 40,
       "bearish": 13,
-      "neutral": 51
+      "neutral": 52
     },
     {
       "name": "博通",
@@ -121,20 +121,20 @@
       "neutral": 57
     },
     {
+      "name": "Intel",
+      "ticker": "INTC",
+      "count": 88,
+      "bullish": 24,
+      "bearish": 8,
+      "neutral": 56
+    },
+    {
       "name": "特斯拉",
       "ticker": "TSLA",
       "count": 87,
       "bullish": 10,
       "bearish": 16,
       "neutral": 61
-    },
-    {
-      "name": "Intel",
-      "ticker": "INTC",
-      "count": 87,
-      "bullish": 24,
-      "bearish": 8,
-      "neutral": 55
     },
     {
       "name": "蘋果",
@@ -153,20 +153,20 @@
       "neutral": 31
     },
     {
+      "name": "Amazon",
+      "ticker": "AMZN",
+      "count": 83,
+      "bullish": 26,
+      "bearish": 4,
+      "neutral": 53
+    },
+    {
       "name": "SK海力士",
       "ticker": "SKHY",
       "count": 82,
       "bullish": 35,
       "bearish": 6,
       "neutral": 41
-    },
-    {
-      "name": "Amazon",
-      "ticker": "AMZN",
-      "count": 82,
-      "bullish": 26,
-      "bearish": 4,
-      "neutral": 52
     },
     {
       "name": "羅素2000",
@@ -227,18 +227,18 @@
     {
       "name": "Apple",
       "ticker": "AAPL",
-      "count": 55,
+      "count": 56,
       "bullish": 15,
       "bearish": 3,
-      "neutral": 37
+      "neutral": 38
     },
     {
       "name": "比特幣",
       "ticker": "BTC",
-      "count": 54,
+      "count": 55,
       "bullish": 7,
       "bearish": 26,
-      "neutral": 21
+      "neutral": 22
     },
     {
       "name": "標普500指數",
@@ -377,6 +377,14 @@
       "neutral": 16
     },
     {
+      "name": "元大台灣50",
+      "ticker": "00505O",
+      "count": 30,
+      "bullish": 13,
+      "bearish": 0,
+      "neutral": 17
+    },
+    {
       "name": "QQQ",
       "ticker": "QQQ",
       "count": 30,
@@ -391,14 +399,6 @@
       "bullish": 14,
       "bearish": 0,
       "neutral": 16
-    },
-    {
-      "name": "元大台灣50",
-      "ticker": "00505O",
-      "count": 29,
-      "bullish": 12,
-      "bearish": 0,
-      "neutral": 17
     },
     {
       "name": "Salesforce",
@@ -417,20 +417,20 @@
       "neutral": 9
     },
     {
+      "name": "Oracle",
+      "ticker": "ORCL",
+      "count": 28,
+      "bullish": 2,
+      "bearish": 5,
+      "neutral": 21
+    },
+    {
       "name": "高通",
       "ticker": "QCOM",
       "count": 27,
       "bullish": 8,
       "bearish": 2,
       "neutral": 17
-    },
-    {
-      "name": "Oracle",
-      "ticker": "ORCL",
-      "count": 27,
-      "bullish": 2,
-      "bearish": 5,
-      "neutral": 20
     },
     {
       "name": "Nebius",
@@ -449,11 +449,35 @@
       "neutral": 15
     },
     {
+      "name": "阿里巴巴",
+      "ticker": "BABA",
+      "count": 24,
+      "bullish": 2,
+      "bearish": 2,
+      "neutral": 20
+    },
+    {
       "name": "台股",
       "ticker": "TWII",
       "count": 24,
       "bullish": 11,
       "bearish": 3,
+      "neutral": 10
+    },
+    {
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
+      "count": 24,
+      "bullish": 14,
+      "bearish": 0,
+      "neutral": 10
+    },
+    {
+      "name": "Cloudflare",
+      "ticker": "NET",
+      "count": 24,
+      "bullish": 13,
+      "bearish": 1,
       "neutral": 10
     },
     {
@@ -465,36 +489,12 @@
       "neutral": 8
     },
     {
-      "name": "阿里巴巴",
-      "ticker": "BABA",
-      "count": 23,
-      "bullish": 2,
-      "bearish": 2,
-      "neutral": 19
-    },
-    {
       "name": "SanDisk",
       "ticker": "SNDK",
       "count": 23,
       "bullish": 9,
       "bearish": 4,
       "neutral": 10
-    },
-    {
-      "name": "CrowdStrike",
-      "ticker": "CRWD",
-      "count": 23,
-      "bullish": 14,
-      "bearish": 0,
-      "neutral": 9
-    },
-    {
-      "name": "Cloudflare",
-      "ticker": "NET",
-      "count": 23,
-      "bullish": 13,
-      "bearish": 1,
-      "neutral": 9
     },
     {
       "name": "國巨",
@@ -721,6 +721,14 @@
       "neutral": 5
     },
     {
+      "name": "Palo Alto Networks",
+      "ticker": "PANW",
+      "count": 13,
+      "bullish": 5,
+      "bearish": 0,
+      "neutral": 8
+    },
+    {
       "name": "Micron",
       "ticker": "MU",
       "count": 13,
@@ -745,11 +753,11 @@
       "neutral": 5
     },
     {
-      "name": "Palo Alto Networks",
-      "ticker": "PANW",
+      "name": "Bloom Energy",
+      "ticker": "BE",
       "count": 12,
-      "bullish": 5,
-      "bearish": 0,
+      "bullish": 4,
+      "bearish": 1,
       "neutral": 7
     },
     {
@@ -833,14 +841,6 @@
       "neutral": 7
     },
     {
-      "name": "Bloom Energy",
-      "ticker": "BE",
-      "count": 11,
-      "bullish": 4,
-      "bearish": 1,
-      "neutral": 6
-    },
-    {
       "name": "長鑫存儲",
       "ticker": null,
       "count": 10,
@@ -879,6 +879,14 @@
       "bullish": 6,
       "bearish": 0,
       "neutral": 4
+    },
+    {
+      "name": "台指期",
+      "ticker": "TX",
+      "count": 10,
+      "bullish": 2,
+      "bearish": 2,
+      "neutral": 6
     },
     {
       "name": "Seagate",
@@ -951,14 +959,6 @@
       "bullish": 3,
       "bearish": 3,
       "neutral": 3
-    },
-    {
-      "name": "台指期",
-      "ticker": "TX",
-      "count": 9,
-      "bullish": 2,
-      "bearish": 2,
-      "neutral": 5
     },
     {
       "name": "加權指數",
@@ -1185,6 +1185,14 @@
       "neutral": 5
     },
     {
+      "name": "Cerebras",
+      "ticker": "CBRS",
+      "count": 7,
+      "bullish": 2,
+      "bearish": 1,
+      "neutral": 4
+    },
+    {
       "name": "華為",
       "ticker": null,
       "count": 6,
@@ -1263,6 +1271,14 @@
       "bullish": 1,
       "bearish": 0,
       "neutral": 5
+    },
+    {
+      "name": "字節跳動",
+      "ticker": null,
+      "count": 6,
+      "bullish": 1,
+      "bearish": 1,
+      "neutral": 4
     },
     {
       "name": "三星電機",
@@ -1361,14 +1377,6 @@
       "neutral": 2
     },
     {
-      "name": "Cerebras",
-      "ticker": "CBRS",
-      "count": 6,
-      "bullish": 2,
-      "bearish": 1,
-      "neutral": 3
-    },
-    {
       "name": "Apollo",
       "ticker": "APO",
       "count": 6,
@@ -1463,14 +1471,6 @@
       "bullish": 1,
       "bearish": 2,
       "neutral": 2
-    },
-    {
-      "name": "字節跳動",
-      "ticker": null,
-      "count": 5,
-      "bullish": 1,
-      "bearish": 1,
-      "neutral": 3
     },
     {
       "name": "大立光",
@@ -1887,6 +1887,14 @@
       "bullish": 1,
       "bearish": 1,
       "neutral": 2
+    },
+    {
+      "name": "Groq",
+      "ticker": null,
+      "count": 4,
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 3
     },
     {
       "name": "Google / Alphabet",
@@ -2393,6 +2401,14 @@
       "neutral": 1
     },
     {
+      "name": "Vanguard S&P 500 ETF",
+      "ticker": "VOO",
+      "count": 3,
+      "bullish": 2,
+      "bearish": 0,
+      "neutral": 1
+    },
+    {
       "name": "VT",
       "ticker": "VT",
       "count": 3,
@@ -2625,14 +2641,6 @@
       "neutral": 3
     },
     {
-      "name": "Groq",
-      "ticker": null,
-      "count": 3,
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 2
-    },
-    {
       "name": "Google/Alphabet",
       "ticker": "GOOGL",
       "count": 3,
@@ -2719,6 +2727,14 @@
       "bullish": 0,
       "bearish": 2,
       "neutral": 1
+    },
+    {
+      "name": "AEP",
+      "ticker": "AEP",
+      "count": 3,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 3
     },
     {
       "name": "ADI",
@@ -3457,14 +3473,6 @@
       "neutral": 0
     },
     {
-      "name": "Vanguard S&P 500 ETF",
-      "ticker": "VOO",
-      "count": 2,
-      "bullish": 1,
-      "bearish": 0,
-      "neutral": 1
-    },
-    {
       "name": "VTI",
       "ticker": "VTI",
       "count": 2,
@@ -3841,6 +3849,14 @@
       "neutral": 2
     },
     {
+      "name": "Block",
+      "ticker": "XYZ",
+      "count": 2,
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 1
+    },
+    {
       "name": "Best Buy",
       "ticker": "BBY",
       "count": 2,
@@ -3883,14 +3899,6 @@
     {
       "name": "AST Space Mobile",
       "ticker": "ASTS",
-      "count": 2,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 2
-    },
-    {
-      "name": "AEP",
-      "ticker": "AEP",
       "count": 2,
       "bullish": 0,
       "bearish": 0,
@@ -4031,6 +4039,14 @@
       "bullish": 0,
       "bearish": 0,
       "neutral": 1
+    },
+    {
+      "name": "高股息 ETF",
+      "ticker": null,
+      "count": 1,
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0
     },
     {
       "name": "高盛高Beta動量股票籃子",
@@ -8169,6 +8185,14 @@
       "neutral": 0
     },
     {
+      "name": "Teladoc",
+      "ticker": "TDOC",
+      "count": 1,
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0
+    },
+    {
       "name": "Tata Motors",
       "ticker": null,
       "count": 1,
@@ -9409,6 +9433,14 @@
       "neutral": 0
     },
     {
+      "name": "Invesco QQQ Trust",
+      "ticker": "QQQ",
+      "count": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1
+    },
+    {
       "name": "Intel（英特爾）",
       "ticker": "INTC",
       "count": 1,
@@ -9745,6 +9777,14 @@
       "neutral": 1
     },
     {
+      "name": "Froppy（逐字稿原文）",
+      "ticker": null,
+      "count": 1,
+      "bullish": 1,
+      "bearish": 0,
+      "neutral": 0
+    },
+    {
       "name": "Five9",
       "ticker": "FIVN",
       "count": 1,
@@ -9759,6 +9799,14 @@
       "bullish": 0,
       "bearish": 1,
       "neutral": 0
+    },
+    {
+      "name": "Farby（逐字稿原文）",
+      "ticker": null,
+      "count": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1
     },
     {
       "name": "Fanuc",
@@ -10209,14 +10257,6 @@
       "neutral": 1
     },
     {
-      "name": "Block",
-      "ticker": "SQ",
-      "count": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1
-    },
-    {
       "name": "BlackStone",
       "ticker": "BX",
       "count": 1,
@@ -10242,6 +10282,14 @@
     },
     {
       "name": "Berkshire Hathaway（波克夏）",
+      "ticker": "BRK.B",
+      "count": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1
+    },
+    {
+      "name": "Berkshire Hathaway B",
       "ticker": "BRK.B",
       "count": 1,
       "bullish": 0,
@@ -10601,6 +10649,14 @@
       "neutral": 0
     },
     {
+      "name": "AIS（逐字稿原文）",
+      "ticker": null,
+      "count": 1,
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 0
+    },
+    {
       "name": "AIQ",
       "ticker": "AIQ",
       "count": 1,
@@ -10852,26 +10908,26 @@
   "industries": [
     {
       "name": "AI",
-      "count": 388
+      "count": 389
     },
     {
       "name": "半導體",
-      "count": 355
+      "count": 356
     },
     {
       "name": "美股",
-      "count": 260
+      "count": 262
     },
     {
       "name": "台股",
       "count": 129
     },
     {
-      "name": "總體經濟",
-      "count": 94
+      "name": "科技",
+      "count": 95
     },
     {
-      "name": "科技",
+      "name": "總體經濟",
       "count": 94
     },
     {
@@ -10888,7 +10944,7 @@
     },
     {
       "name": "ETF",
-      "count": 7
+      "count": 8
     },
     {
       "name": "金融",
@@ -11509,6 +11565,30 @@
         "那斯達克",
         "費城半導體指數",
         "羅素2000指數"
+      ]
+    },
+    "43zjCA2sU3Q": {
+      "industries": [
+        "科技",
+        "美股",
+        "ETF"
+      ],
+      "mentions": [
+        "Froppy（逐字稿原文）",
+        "Anthropic",
+        "OpenAI",
+        "Farby（逐字稿原文）",
+        "Palo Alto Networks",
+        "CrowdStrike",
+        "Block",
+        "Teladoc",
+        "元大台灣50",
+        "Vanguard S&P 500 ETF",
+        "Invesco QQQ Trust",
+        "Berkshire Hathaway B",
+        "AIS（逐字稿原文）",
+        "高股息 ETF",
+        "台指期"
       ]
     },
     "46hmTUicOf8": {
@@ -19955,6 +20035,34 @@
         "BlackRock"
       ]
     },
+    "kp-newsletter-71": {
+      "industries": [
+        "AI",
+        "半導體",
+        "美股"
+      ],
+      "mentions": [
+        "OpenAI",
+        "NVIDIA",
+        "Bloom Energy",
+        "SpaceX",
+        "Cerebras",
+        "Groq",
+        "AMD",
+        "Amazon",
+        "Oracle",
+        "AEP",
+        "阿里巴巴",
+        "字節跳動",
+        "微軟",
+        "Google",
+        "Apple",
+        "Cloudflare",
+        "Anthropic",
+        "Intel",
+        "比特幣"
+      ]
+    },
     "kr6LjFp-IQU": {
       "industries": [
         "ETF",
@@ -22770,5 +22878,5 @@
       "mentions": []
     }
   },
-  "generated_at": "2026-12-05T02:01:25"
+  "generated_at": "2026-12-05T13:34:24"
 }
