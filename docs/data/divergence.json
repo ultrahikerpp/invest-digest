@@ -34,13 +34,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 34.7,
-        "fwd_pe": 29.2,
-        "mkt_cap": 110459961344,
+        "pe": 35.1,
+        "fwd_pe": 29.8,
+        "mkt_cap": 112617193472,
         "currency": "USD",
         "w52_low": 115.53,
         "w52_high": 197.87,
-        "price": 185.1,
+        "price": 188.72,
         "eps_growth": 0.427,
         "rev_growth": 0.189
       }
@@ -113,13 +113,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 37.1,
+        "pe": 38.3,
         "fwd_pe": 13.4,
-        "mkt_cap": 24665065472,
+        "mkt_cap": 24750708736,
         "currency": "USD",
         "w52_low": 53.1,
         "w52_high": 134.92,
-        "price": 63.36,
+        "price": 63.58,
         "eps_growth": 0.261,
         "rev_growth": 0.111
       }
@@ -127,10 +127,10 @@
     {
       "name": "費城半導體指數",
       "ticker": "SOX",
-      "total_mentions": 67,
+      "total_mentions": 66,
       "channel_count": 3,
-      "total_bullish": 24,
-      "total_bearish": 21,
+      "total_bullish": 22,
+      "total_bearish": 22,
       "total_neutral": 22,
       "bull_channels": 1,
       "bear_channels": 1,
@@ -142,16 +142,16 @@
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
           "mentions": 34,
-          "bullish": 15,
-          "bearish": 9,
+          "bullish": 14,
+          "bearish": 10,
           "neutral": 10,
           "stance": "看多"
         },
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 31,
-          "bullish": 9,
+          "mentions": 30,
+          "bullish": 8,
           "bearish": 10,
           "neutral": 12,
           "stance": "中立"
@@ -166,6 +166,60 @@
           "stance": "看空"
         }
       ]
+    },
+    {
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "total_mentions": 9,
+      "channel_count": 3,
+      "total_bullish": 3,
+      "total_bearish": 2,
+      "total_neutral": 4,
+      "bull_channels": 1,
+      "bear_channels": 1,
+      "neutral_channels": 1,
+      "consensus": "多空分歧",
+      "divergence_score": 0.667,
+      "channels": [
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 5,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 2,
+          "neutral": 1,
+          "stance": "看空"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 396.7,
+        "fwd_pe": 164.9,
+        "mkt_cap": 1411174236160,
+        "currency": "USD",
+        "w52_low": 297.38,
+        "w52_high": 498.83,
+        "price": 357.0,
+        "eps_growth": -0.436,
+        "rev_growth": -0.002
+      }
     },
     {
       "name": "Nasdaq",
@@ -211,12 +265,64 @@
       ]
     },
     {
+      "name": "標普 500",
+      "ticker": "SPX",
+      "total_mentions": 11,
+      "channel_count": 4,
+      "total_bullish": 2,
+      "total_bearish": 1,
+      "total_neutral": 8,
+      "bull_channels": 1,
+      "bear_channels": 1,
+      "neutral_channels": 2,
+      "consensus": "多空分歧",
+      "divergence_score": 0.5,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 7,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 6,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ]
+    },
+    {
       "name": "NVIDIA",
       "ticker": "NVDA",
-      "total_mentions": 68,
+      "total_mentions": 70,
       "channel_count": 4,
       "total_bullish": 26,
-      "total_bearish": 8,
+      "total_bearish": 10,
       "total_neutral": 34,
       "bull_channels": 2,
       "bear_channels": 0,
@@ -227,18 +333,18 @@
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 30,
+          "mentions": 31,
           "bullish": 10,
-          "bearish": 3,
+          "bearish": 4,
           "neutral": 17,
           "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 21,
+          "mentions": 22,
           "bullish": 12,
-          "bearish": 2,
+          "bearish": 3,
           "neutral": 7,
           "stance": "看多"
         },
@@ -262,13 +368,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.1,
+        "pe": 14.2,
         "fwd_pe": 7.9,
-        "mkt_cap": 3169291075584,
+        "mkt_cap": 3174929530880,
         "currency": "USD",
         "w52_low": 124.5,
         "w52_high": 243.37,
-        "price": 131.24,
+        "price": 131.48,
         "eps_growth": 1.077,
         "rev_growth": 1.032
       }
@@ -276,11 +382,11 @@
     {
       "name": "台積電",
       "ticker": "TSM",
-      "total_mentions": 62,
+      "total_mentions": 61,
       "channel_count": 4,
-      "total_bullish": 27,
+      "total_bullish": 25,
       "total_bearish": 0,
-      "total_neutral": 35,
+      "total_neutral": 36,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 4,
@@ -290,8 +396,8 @@
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 28,
-          "bullish": 14,
+          "mentions": 27,
+          "bullish": 13,
           "bearish": 0,
           "neutral": 14,
           "stance": "中立"
@@ -299,8 +405,8 @@
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 19,
-          "bullish": 9,
+          "mentions": 18,
+          "bullish": 8,
           "bearish": 0,
           "neutral": 10,
           "stance": "中立"
@@ -308,10 +414,10 @@
         {
           "channel_id": "UC23rnlQU_qE3cec9x709peA",
           "channel_name": "Gooaye 股癌",
-          "mentions": 10,
+          "mentions": 11,
           "bullish": 3,
           "bearish": 0,
-          "neutral": 7,
+          "neutral": 8,
           "stance": "中立"
         },
         {
@@ -325,13 +431,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 22.1,
-        "fwd_pe": 14.6,
-        "mkt_cap": 1769054011392,
+        "pe": 22.2,
+        "fwd_pe": 14.5,
+        "mkt_cap": 1762726510592,
         "currency": "USD",
         "w52_low": 275.08,
         "w52_high": 487.47,
-        "price": 341.09,
+        "price": 339.9,
         "eps_growth": 0.687,
         "rev_growth": 0.509
       }
@@ -339,10 +445,10 @@
     {
       "name": "道瓊指數",
       "ticker": "DJIA",
-      "total_mentions": 52,
+      "total_mentions": 51,
       "channel_count": 3,
-      "total_bullish": 3,
-      "total_bearish": 16,
+      "total_bullish": 4,
+      "total_bearish": 14,
       "total_neutral": 33,
       "bull_channels": 0,
       "bear_channels": 0,
@@ -354,17 +460,17 @@
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
           "mentions": 31,
-          "bullish": 2,
-          "bearish": 10,
+          "bullish": 3,
+          "bearish": 9,
           "neutral": 19,
           "stance": "中立"
         },
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 20,
+          "mentions": 19,
           "bullish": 1,
-          "bearish": 6,
+          "bearish": 5,
           "neutral": 13,
           "stance": "中立"
         },
@@ -385,8 +491,8 @@
       "total_mentions": 47,
       "channel_count": 2,
       "total_bullish": 9,
-      "total_bearish": 7,
-      "total_neutral": 31,
+      "total_bearish": 8,
+      "total_neutral": 30,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 2,
@@ -407,8 +513,8 @@
           "channel_name": "游庭皓的財經皓角",
           "mentions": 22,
           "bullish": 7,
-          "bearish": 3,
-          "neutral": 12,
+          "bearish": 4,
+          "neutral": 11,
           "stance": "中立"
         }
       ]
@@ -418,9 +524,9 @@
       "ticker": "META",
       "total_mentions": 45,
       "channel_count": 4,
-      "total_bullish": 17,
+      "total_bullish": 16,
       "total_bearish": 5,
-      "total_neutral": 23,
+      "total_neutral": 24,
       "bull_channels": 2,
       "bear_channels": 0,
       "neutral_channels": 2,
@@ -428,22 +534,22 @@
       "divergence_score": 0.0,
       "channels": [
         {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 19,
+          "bullish": 3,
+          "bearish": 3,
+          "neutral": 13,
+          "stance": "中立"
+        },
+        {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 18,
-          "bullish": 12,
+          "mentions": 17,
+          "bullish": 11,
           "bearish": 2,
           "neutral": 4,
           "stance": "看多"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 18,
-          "bullish": 3,
-          "bearish": 3,
-          "neutral": 12,
-          "stance": "中立"
         },
         {
           "channel_id": "fomo-newsletter",
@@ -465,25 +571,25 @@
         }
       ],
       "fundamentals": {
-        "pe": 22.5,
-        "fwd_pe": 18.5,
-        "mkt_cap": 1685777022976,
+        "pe": 22.0,
+        "fwd_pe": 18.4,
+        "mkt_cap": 1672893693952,
         "currency": "USD",
         "w52_low": 520.26,
         "w52_high": 779.82,
-        "price": 659.48,
+        "price": 654.43,
         "eps_growth": 2.648,
         "rev_growth": 0.261
       }
     },
     {
-      "name": "OpenAI",
-      "ticker": null,
+      "name": "Anthropic",
+      "ticker": "ANT",
       "total_mentions": 44,
       "channel_count": 4,
-      "total_bullish": 2,
-      "total_bearish": 3,
-      "total_neutral": 39,
+      "total_bullish": 5,
+      "total_bearish": 2,
+      "total_neutral": 37,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 4,
@@ -491,21 +597,21 @@
       "divergence_score": 0.0,
       "channels": [
         {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
           "mentions": 17,
-          "bullish": 0,
+          "bullish": 3,
           "bearish": 1,
-          "neutral": 16,
+          "neutral": 13,
           "stance": "中立"
         },
         {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 15,
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 17,
           "bullish": 1,
           "bearish": 1,
-          "neutral": 13,
+          "neutral": 15,
           "stance": "中立"
         },
         {
@@ -520,22 +626,33 @@
         {
           "channel_id": "UC23rnlQU_qE3cec9x709peA",
           "channel_name": "Gooaye 股癌",
-          "mentions": 6,
+          "mentions": 4,
           "bullish": 1,
-          "bearish": 1,
-          "neutral": 4,
+          "bearish": 0,
+          "neutral": 3,
           "stance": "中立"
         }
-      ]
+      ],
+      "fundamentals": {
+        "pe": null,
+        "fwd_pe": 237.1,
+        "mkt_cap": 1581138837504,
+        "currency": "USD",
+        "w52_low": 73.85,
+        "w52_high": 128.27,
+        "price": 118.29,
+        "eps_growth": null,
+        "rev_growth": 11.269
+      }
     },
     {
-      "name": "Anthropic",
-      "ticker": "ANT",
-      "total_mentions": 43,
+      "name": "OpenAI",
+      "ticker": null,
+      "total_mentions": 44,
       "channel_count": 4,
-      "total_bullish": 4,
-      "total_bearish": 2,
-      "total_neutral": 37,
+      "total_bullish": 3,
+      "total_bearish": 3,
+      "total_neutral": 38,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 4,
@@ -543,21 +660,21 @@
       "divergence_score": 0.0,
       "channels": [
         {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 16,
-          "bullish": 2,
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 18,
+          "bullish": 0,
           "bearish": 1,
-          "neutral": 13,
+          "neutral": 17,
           "stance": "中立"
         },
         {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 16,
-          "bullish": 1,
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 15,
+          "bullish": 2,
           "bearish": 1,
-          "neutral": 14,
+          "neutral": 12,
           "stance": "中立"
         },
         {
@@ -574,21 +691,73 @@
           "channel_name": "Gooaye 股癌",
           "mentions": 5,
           "bullish": 1,
+          "bearish": 1,
+          "neutral": 3,
+          "stance": "中立"
+        }
+      ]
+    },
+    {
+      "name": "美光",
+      "ticker": "MU",
+      "total_mentions": 42,
+      "channel_count": 4,
+      "total_bullish": 16,
+      "total_bearish": 5,
+      "total_neutral": 21,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 4,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 20,
+          "bullish": 8,
+          "bearish": 3,
+          "neutral": 9,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 20,
+          "bullish": 8,
+          "bearish": 2,
+          "neutral": 10,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
           "bearish": 0,
-          "neutral": 4,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
           "stance": "中立"
         }
       ],
       "fundamentals": {
-        "pe": null,
-        "fwd_pe": 229.1,
-        "mkt_cap": 1527272570880,
+        "pe": 10.0,
+        "fwd_pe": 3.6,
+        "mkt_cap": 826215104512,
         "currency": "USD",
-        "w52_low": 73.85,
-        "w52_high": 128.27,
-        "price": 114.26,
-        "eps_growth": null,
-        "rev_growth": 11.269
+        "w52_low": 221.69,
+        "w52_high": 1255.0,
+        "price": 728.12,
+        "eps_growth": 10.595,
+        "rev_growth": 3.793
       }
     },
     {
@@ -596,12 +765,12 @@
       "ticker": "AMD",
       "total_mentions": 41,
       "channel_count": 4,
-      "total_bullish": 14,
-      "total_bearish": 6,
+      "total_bullish": 13,
+      "total_bearish": 7,
       "total_neutral": 21,
-      "bull_channels": 2,
+      "bull_channels": 1,
       "bear_channels": 0,
-      "neutral_channels": 2,
+      "neutral_channels": 3,
       "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
@@ -609,10 +778,10 @@
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
           "mentions": 23,
-          "bullish": 10,
-          "bearish": 4,
+          "bullish": 9,
+          "bearish": 5,
           "neutral": 9,
-          "stance": "看多"
+          "stance": "中立"
         },
         {
           "channel_id": "fomo-newsletter",
@@ -643,111 +812,48 @@
         }
       ],
       "fundamentals": {
-        "pe": 89.6,
-        "fwd_pe": 23.8,
-        "mkt_cap": 693968961536,
+        "pe": 94.4,
+        "fwd_pe": 24.5,
+        "mkt_cap": 713846358016,
         "currency": "USD",
         "w52_low": 188.22,
         "w52_high": 658.52,
-        "price": 419.19,
+        "price": 431.31,
         "eps_growth": 0.938,
         "rev_growth": 0.447
       }
     },
     {
-      "name": "美光",
-      "ticker": "MU",
-      "total_mentions": 40,
-      "channel_count": 4,
-      "total_bullish": 16,
-      "total_bearish": 4,
-      "total_neutral": 20,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 4,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 19,
-          "bullish": 8,
-          "bearish": 2,
-          "neutral": 9,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 19,
-          "bullish": 8,
-          "bearish": 2,
-          "neutral": 9,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 9.0,
-        "fwd_pe": 3.3,
-        "mkt_cap": 756870676480,
-        "currency": "USD",
-        "w52_low": 221.69,
-        "w52_high": 1255.0,
-        "price": 666.68,
-        "eps_growth": 10.595,
-        "rev_growth": 3.793
-      }
-    },
-    {
       "name": "微軟",
       "ticker": "MSFT",
-      "total_mentions": 36,
+      "total_mentions": 38,
       "channel_count": 3,
-      "total_bullish": 10,
+      "total_bullish": 11,
       "total_bearish": 3,
-      "total_neutral": 23,
-      "bull_channels": 0,
+      "total_neutral": 24,
+      "bull_channels": 1,
       "bear_channels": 0,
-      "neutral_channels": 3,
-      "consensus": "中立共識",
+      "neutral_channels": 2,
+      "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 17,
+          "mentions": 18,
           "bullish": 3,
           "bearish": 2,
-          "neutral": 12,
+          "neutral": 13,
           "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 15,
-          "bullish": 7,
+          "mentions": 16,
+          "bullish": 8,
           "bearish": 1,
           "neutral": 7,
-          "stance": "中立"
+          "stance": "看多"
         },
         {
           "channel_id": "fomo-newsletter",
@@ -760,13 +866,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 24.4,
-        "fwd_pe": 19.3,
-        "mkt_cap": 3475012845568,
+        "pe": 23.1,
+        "fwd_pe": 19.0,
+        "mkt_cap": 3419019935744,
         "currency": "USD",
         "w52_low": 349.2,
         "w52_high": 559.15,
-        "price": 467.9,
+        "price": 460.44,
         "eps_growth": 0.323,
         "rev_growth": 0.188
       }
@@ -824,87 +930,24 @@
       ],
       "fundamentals": {
         "pe": null,
-        "fwd_pe": -24.9,
-        "mkt_cap": 24970045440,
+        "fwd_pe": -26.2,
+        "mkt_cap": 26007218176,
         "currency": "USD",
         "w52_low": 37.4,
         "w52_high": 138.25,
-        "price": 44.9,
+        "price": 46.76,
         "eps_growth": null,
         "rev_growth": 1.682
       }
     },
     {
-      "name": "SpaceX",
-      "ticker": "SPCX",
-      "total_mentions": 31,
-      "channel_count": 4,
-      "total_bullish": 8,
-      "total_bearish": 2,
-      "total_neutral": 21,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 4,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 10,
-          "bullish": 4,
-          "bearish": 0,
-          "neutral": 6,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 8,
-          "bullish": 2,
-          "bearish": 0,
-          "neutral": 6,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 8,
-          "bullish": 2,
-          "bearish": 2,
-          "neutral": 4,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 5,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 5,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 572.5,
-        "fwd_pe": 45.2,
-        "mkt_cap": 1788218703872,
-        "currency": "USD",
-        "w52_low": 104.83,
-        "w52_high": 225.64,
-        "price": 131.67,
-        "eps_growth": null,
-        "rev_growth": 1.614
-      }
-    },
-    {
       "name": "Google",
       "ticker": "GOOGL",
-      "total_mentions": 30,
+      "total_mentions": 32,
       "channel_count": 4,
       "total_bullish": 6,
       "total_bearish": 2,
-      "total_neutral": 22,
+      "total_neutral": 24,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 4,
@@ -914,10 +957,10 @@
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 10,
+          "mentions": 11,
           "bullish": 4,
           "bearish": 2,
-          "neutral": 4,
+          "neutral": 5,
           "stance": "中立"
         },
         {
@@ -941,47 +984,110 @@
         {
           "channel_id": "UC23rnlQU_qE3cec9x709peA",
           "channel_name": "Gooaye 股癌",
-          "mentions": 4,
+          "mentions": 5,
           "bullish": 1,
           "bearish": 0,
-          "neutral": 3,
+          "neutral": 4,
           "stance": "中立"
         }
       ],
       "fundamentals": {
         "pe": 14.9,
-        "fwd_pe": 18.5,
-        "mkt_cap": 3500471746560,
+        "fwd_pe": 18.3,
+        "mkt_cap": 3466723328000,
         "currency": "USD",
         "w52_low": 262.73,
         "w52_high": 408.61,
-        "price": 284.73,
+        "price": 281.99,
         "eps_growth": -0.262,
         "rev_growth": 0.247
       }
     },
     {
+      "name": "SpaceX",
+      "ticker": "SPCX",
+      "total_mentions": 30,
+      "channel_count": 4,
+      "total_bullish": 8,
+      "total_bearish": 2,
+      "total_neutral": 20,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 4,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 10,
+          "bullish": 4,
+          "bearish": 0,
+          "neutral": 6,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 8,
+          "bullish": 2,
+          "bearish": 2,
+          "neutral": 4,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 7,
+          "bullish": 2,
+          "bearish": 0,
+          "neutral": 5,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 5,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 5,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 574.6,
+        "fwd_pe": 43.7,
+        "mkt_cap": 1872964616192,
+        "currency": "USD",
+        "w52_low": 104.83,
+        "w52_high": 225.64,
+        "price": 137.91,
+        "eps_growth": null,
+        "rev_growth": 1.614
+      }
+    },
+    {
       "name": "台股加權指數",
       "ticker": "^TWII",
-      "total_mentions": 28,
+      "total_mentions": 29,
       "channel_count": 3,
-      "total_bullish": 12,
+      "total_bullish": 11,
       "total_bearish": 3,
-      "total_neutral": 13,
-      "bull_channels": 1,
+      "total_neutral": 15,
+      "bull_channels": 0,
       "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "偏多",
+      "neutral_channels": 3,
+      "consensus": "中立共識",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
           "mentions": 22,
-          "bullish": 11,
+          "bullish": 10,
           "bearish": 2,
-          "neutral": 9,
-          "stance": "看多"
+          "neutral": 10,
+          "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
@@ -995,10 +1101,10 @@
         {
           "channel_id": "UC23rnlQU_qE3cec9x709peA",
           "channel_name": "Gooaye 股癌",
-          "mentions": 2,
+          "mentions": 3,
           "bullish": 1,
           "bearish": 0,
-          "neutral": 1,
+          "neutral": 2,
           "stance": "中立"
         }
       ]
@@ -1037,13 +1143,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 39.4,
-        "fwd_pe": 16.0,
-        "mkt_cap": 1474096922624,
+        "pe": 39.7,
+        "fwd_pe": 16.2,
+        "mkt_cap": 1494146220032,
         "currency": "USD",
         "w52_low": 278.0,
         "w52_high": 495.0,
-        "price": 308.8,
+        "price": 313.0,
         "eps_growth": 2.153,
         "rev_growth": 0.855
       }
@@ -1051,11 +1157,11 @@
     {
       "name": "那斯達克",
       "ticker": "^IXIC",
-      "total_mentions": 24,
+      "total_mentions": 25,
       "channel_count": 3,
-      "total_bullish": 3,
-      "total_bearish": 4,
-      "total_neutral": 17,
+      "total_bullish": 4,
+      "total_bearish": 5,
+      "total_neutral": 16,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 3,
@@ -1067,15 +1173,15 @@
           "channel_name": "游庭皓的財經皓角",
           "mentions": 20,
           "bullish": 3,
-          "bearish": 4,
-          "neutral": 13,
+          "bearish": 5,
+          "neutral": 12,
           "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 3,
-          "bullish": 0,
+          "mentions": 4,
+          "bullish": 1,
           "bearish": 0,
           "neutral": 3,
           "stance": "中立"
@@ -1135,12 +1241,12 @@
       ],
       "fundamentals": {
         "pe": 14.9,
-        "fwd_pe": 18.5,
-        "mkt_cap": 3500471746560,
+        "fwd_pe": 18.3,
+        "mkt_cap": 3466723328000,
         "currency": "USD",
         "w52_low": 262.73,
         "w52_high": 408.61,
-        "price": 284.73,
+        "price": 281.99,
         "eps_growth": -0.262,
         "rev_growth": 0.247
       }
@@ -1197,13 +1303,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 39.1,
-        "fwd_pe": 33.2,
-        "mkt_cap": 5102354038784,
+        "pe": 38.7,
+        "fwd_pe": 33.3,
+        "mkt_cap": 5114601406464,
         "currency": "USD",
         "w52_low": 243.42,
         "w52_high": 360.83,
-        "price": 351.07,
+        "price": 351.95,
         "eps_growth": 0.141,
         "rev_growth": 0.117
       }
@@ -1260,13 +1366,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 393.9,
-        "fwd_pe": 165.6,
-        "mkt_cap": 1416826585088,
+        "pe": 396.7,
+        "fwd_pe": 164.9,
+        "mkt_cap": 1411174236160,
         "currency": "USD",
         "w52_low": 297.38,
         "w52_high": 498.83,
-        "price": 358.44,
+        "price": 357.0,
         "eps_growth": -0.436,
         "rev_growth": -0.002
       }
@@ -1308,11 +1414,11 @@
     {
       "name": "道瓊",
       "ticker": "^DJI",
-      "total_mentions": 19,
+      "total_mentions": 20,
       "channel_count": 3,
       "total_bullish": 1,
       "total_bearish": 2,
-      "total_neutral": 16,
+      "total_neutral": 17,
       "bull_channels": 0,
       "bear_channels": 1,
       "neutral_channels": 2,
@@ -1322,10 +1428,10 @@
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 14,
+          "mentions": 15,
           "bullish": 1,
           "bearish": 1,
-          "neutral": 12,
+          "neutral": 13,
           "stance": "中立"
         },
         {
@@ -1351,11 +1457,11 @@
     {
       "name": "Amazon",
       "ticker": "AMZN",
-      "total_mentions": 18,
+      "total_mentions": 19,
       "channel_count": 4,
       "total_bullish": 5,
       "total_bearish": 2,
-      "total_neutral": 11,
+      "total_neutral": 12,
       "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 4,
@@ -1365,10 +1471,10 @@
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 7,
+          "mentions": 8,
           "bullish": 3,
           "bearish": 1,
-          "neutral": 3,
+          "neutral": 4,
           "stance": "中立"
         },
         {
@@ -1400,78 +1506,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 20.8,
-        "fwd_pe": 23.5,
-        "mkt_cap": 2783409864704,
+        "pe": 20.6,
+        "fwd_pe": 23.6,
+        "mkt_cap": 2794173235200,
         "currency": "USD",
         "w52_low": 196.0,
         "w52_high": 287.2,
-        "price": 257.41,
+        "price": 258.41,
         "eps_growth": -0.031,
         "rev_growth": 0.121
-      }
-    },
-    {
-      "name": "Intel",
-      "ticker": "INTC",
-      "total_mentions": 18,
-      "channel_count": 4,
-      "total_bullish": 8,
-      "total_bearish": 3,
-      "total_neutral": 7,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 3,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 11,
-          "bullish": 6,
-          "bearish": 3,
-          "neutral": 2,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 2,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": null,
-        "fwd_pe": 30.6,
-        "mkt_cap": 290438152192,
-        "currency": "USD",
-        "w52_low": 34.95,
-        "w52_high": 142.35,
-        "price": 54.68,
-        "eps_growth": -0.327,
-        "rev_growth": 0.209
       }
     },
     {
@@ -1517,13 +1560,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 20.8,
-        "fwd_pe": 23.5,
-        "mkt_cap": 2783409864704,
+        "pe": 20.6,
+        "fwd_pe": 23.6,
+        "mkt_cap": 2794173235200,
         "currency": "USD",
         "w52_low": 196.0,
         "w52_high": 287.2,
-        "price": 257.41,
+        "price": 258.41,
         "eps_growth": -0.031,
         "rev_growth": 0.121
       }
@@ -1562,15 +1605,78 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.8,
-        "fwd_pe": 8.6,
-        "mkt_cap": 294981926912,
+        "pe": 15.2,
+        "fwd_pe": 9.0,
+        "mkt_cap": 309089894400,
         "currency": "USD",
         "w52_low": 92.27,
         "w52_high": 250.25,
-        "price": 94.61,
+        "price": 99.14,
         "eps_growth": 0.545,
         "rev_growth": 0.296
+      }
+    },
+    {
+      "name": "Intel",
+      "ticker": "INTC",
+      "total_mentions": 17,
+      "channel_count": 4,
+      "total_bullish": 7,
+      "total_bearish": 3,
+      "total_neutral": 7,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 3,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 11,
+          "bullish": 6,
+          "bearish": 3,
+          "neutral": 2,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": null,
+        "fwd_pe": 31.6,
+        "mkt_cap": 300350636032,
+        "currency": "USD",
+        "w52_low": 34.95,
+        "w52_high": 142.35,
+        "price": 56.51,
+        "eps_growth": -0.327,
+        "rev_growth": 0.209
       }
     },
     {
@@ -1615,6 +1721,60 @@
           "stance": "中立"
         }
       ]
+    },
+    {
+      "name": "Apple",
+      "ticker": "AAPL",
+      "total_mentions": 16,
+      "channel_count": 3,
+      "total_bullish": 5,
+      "total_bearish": 0,
+      "total_neutral": 11,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 3,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 10,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 7,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 38.7,
+        "fwd_pe": 33.3,
+        "mkt_cap": 5114601406464,
+        "currency": "USD",
+        "w52_low": 243.42,
+        "w52_high": 360.83,
+        "price": 351.95,
+        "eps_growth": 0.141,
+        "rev_growth": 0.117
+      }
     },
     {
       "name": "Marvell",
@@ -1668,13 +1828,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 91.0,
-        "fwd_pe": 16.8,
-        "mkt_cap": 131036798976,
+        "pe": 94.7,
+        "fwd_pe": 17.5,
+        "mkt_cap": 136373665792,
         "currency": "USD",
         "w52_low": 70.69,
         "w52_high": 329.88,
-        "price": 145.6,
+        "price": 151.53,
         "eps_growth": -0.659,
         "rev_growth": 0.521
       }
@@ -1682,9 +1842,9 @@
     {
       "name": "聯發科",
       "ticker": "2454",
-      "total_mentions": 16,
+      "total_mentions": 15,
       "channel_count": 3,
-      "total_bullish": 4,
+      "total_bullish": 3,
       "total_bearish": 0,
       "total_neutral": 12,
       "bull_channels": 0,
@@ -1696,8 +1856,8 @@
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 7,
-          "bullish": 3,
+          "mentions": 6,
+          "bullish": 2,
           "bearish": 0,
           "neutral": 4,
           "stance": "中立"
@@ -1722,132 +1882,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 60.7,
-        "fwd_pe": 24.4,
-        "mkt_cap": 6029165199360,
+        "pe": 58.0,
+        "fwd_pe": 23.3,
+        "mkt_cap": 5757653221376,
         "currency": "TWD",
         "w52_low": 1380.0,
         "w52_high": 5480.0,
-        "price": 3775.0,
+        "price": 3605.0,
         "eps_growth": 0.104,
         "rev_growth": 0.183
-      }
-    },
-    {
-      "name": "Apple",
-      "ticker": "AAPL",
-      "total_mentions": 15,
-      "channel_count": 3,
-      "total_bullish": 4,
-      "total_bearish": 0,
-      "total_neutral": 11,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 3,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 10,
-          "bullish": 3,
-          "bearish": 0,
-          "neutral": 7,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 39.1,
-        "fwd_pe": 33.2,
-        "mkt_cap": 5102354038784,
-        "currency": "USD",
-        "w52_low": 243.42,
-        "w52_high": 360.83,
-        "price": 351.07,
-        "eps_growth": 0.141,
-        "rev_growth": 0.117
-      }
-    },
-    {
-      "name": "Lumentum",
-      "ticker": "LITE",
-      "total_mentions": 14,
-      "channel_count": 4,
-      "total_bullish": 7,
-      "total_bearish": 1,
-      "total_neutral": 6,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 3,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 7,
-          "bullish": 5,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 2,
-          "bullish": 1,
-          "bearish": 1,
-          "neutral": 0,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": null,
-        "fwd_pe": 13.7,
-        "mkt_cap": 49703043072,
-        "currency": "USD",
-        "w52_low": 309.07,
-        "w52_high": 1143.0,
-        "price": 548.09,
-        "eps_growth": 69.8,
-        "rev_growth": 1.365
       }
     },
     {
@@ -1896,10 +1939,10 @@
     {
       "name": "羅素2000指數",
       "ticker": "RUT",
-      "total_mentions": 14,
+      "total_mentions": 13,
       "channel_count": 2,
       "total_bullish": 2,
-      "total_bearish": 4,
+      "total_bearish": 3,
       "total_neutral": 8,
       "bull_channels": 0,
       "bear_channels": 0,
@@ -1910,9 +1953,9 @@
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 12,
+          "mentions": 11,
           "bullish": 2,
-          "bearish": 3,
+          "bearish": 2,
           "neutral": 7,
           "stance": "中立"
         },
@@ -1926,6 +1969,69 @@
           "stance": "中立"
         }
       ]
+    },
+    {
+      "name": "Lumentum",
+      "ticker": "LITE",
+      "total_mentions": 12,
+      "channel_count": 4,
+      "total_bullish": 6,
+      "total_bearish": 1,
+      "total_neutral": 5,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 3,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 6,
+          "bullish": 4,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": null,
+        "fwd_pe": 14.3,
+        "mkt_cap": 51985137664,
+        "currency": "USD",
+        "w52_low": 309.07,
+        "w52_high": 1143.0,
+        "price": 573.25,
+        "eps_growth": 69.8,
+        "rev_growth": 1.365
+      }
     },
     {
       "name": "Oracle",
@@ -1970,167 +2076,70 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.8,
-        "fwd_pe": 8.6,
-        "mkt_cap": 294981926912,
+        "pe": 15.2,
+        "fwd_pe": 9.0,
+        "mkt_cap": 309089894400,
         "currency": "USD",
         "w52_low": 92.27,
         "w52_high": 250.25,
-        "price": 94.61,
+        "price": 99.14,
         "eps_growth": 0.545,
         "rev_growth": 0.296
       }
     },
     {
-      "name": "Coherent",
-      "ticker": "COHR",
+      "name": "QQQ",
+      "ticker": "QQQ",
       "total_mentions": 10,
       "channel_count": 3,
-      "total_bullish": 6,
-      "total_bearish": 0,
-      "total_neutral": 4,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 5,
-          "bullish": 5,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 48.1,
-        "fwd_pe": 14.7,
-        "mkt_cap": 45720018944,
-        "currency": "USD",
-        "w52_low": 160.23,
-        "w52_high": 440.0,
-        "price": 232.15,
-        "eps_growth": 0.601,
-        "rev_growth": 0.499
-      }
-    },
-    {
-      "name": "Tesla",
-      "ticker": "TSLA",
-      "total_mentions": 10,
-      "channel_count": 3,
-      "total_bullish": 3,
+      "total_bullish": 5,
       "total_bearish": 2,
-      "total_neutral": 5,
-      "bull_channels": 0,
-      "bear_channels": 1,
-      "neutral_channels": 2,
-      "consensus": "偏空",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 6,
-          "bullish": 3,
-          "bearish": 0,
-          "neutral": 3,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 3,
-          "bullish": 0,
-          "bearish": 2,
-          "neutral": 1,
-          "stance": "看空"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 393.9,
-        "fwd_pe": 165.6,
-        "mkt_cap": 1416826585088,
-        "currency": "USD",
-        "w52_low": 297.38,
-        "w52_high": 498.83,
-        "price": 358.44,
-        "eps_growth": -0.436,
-        "rev_growth": -0.002
-      }
-    },
-    {
-      "name": "標普 500",
-      "ticker": "SPX",
-      "total_mentions": 10,
-      "channel_count": 3,
-      "total_bullish": 1,
-      "total_bearish": 1,
-      "total_neutral": 8,
-      "bull_channels": 0,
-      "bear_channels": 1,
-      "neutral_channels": 2,
-      "consensus": "偏空",
+      "total_neutral": 3,
+      "bull_channels": 2,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
           "mentions": 7,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 6,
-          "stance": "中立"
+          "bullish": 3,
+          "bearish": 2,
+          "neutral": 2,
+          "stance": "看多"
         },
         {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
           "mentions": 2,
-          "bullish": 0,
+          "bullish": 1,
           "bearish": 0,
-          "neutral": 2,
+          "neutral": 1,
           "stance": "中立"
         },
         {
           "channel_id": "UC23rnlQU_qE3cec9x709peA",
           "channel_name": "Gooaye 股癌",
           "mentions": 1,
-          "bullish": 0,
-          "bearish": 1,
+          "bullish": 1,
+          "bearish": 0,
           "neutral": 0,
-          "stance": "看空"
+          "stance": "看多"
         }
-      ]
+      ],
+      "fundamentals": {
+        "pe": 24.5,
+        "fwd_pe": null,
+        "mkt_cap": null,
+        "currency": "USD",
+        "w52_low": 555.6,
+        "w52_high": 762.86,
+        "price": 651.34,
+        "eps_growth": null,
+        "rev_growth": null
+      }
     },
     {
       "name": "納斯達克100指數",
@@ -2165,6 +2174,114 @@
           "stance": "中立"
         }
       ]
+    },
+    {
+      "name": "美超微",
+      "ticker": "SMCI",
+      "total_mentions": 10,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 5,
+      "total_neutral": 4,
+      "bull_channels": 0,
+      "bear_channels": 1,
+      "neutral_channels": 1,
+      "consensus": "偏空",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 7,
+          "bullish": 0,
+          "bearish": 3,
+          "neutral": 4,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 2,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ],
+      "fundamentals": {
+        "pe": 5.1,
+        "fwd_pe": 3.4,
+        "mkt_cap": 15432513536,
+        "currency": "USD",
+        "w52_low": 19.48,
+        "w52_high": 51.4,
+        "price": 23.41,
+        "eps_growth": 5.813,
+        "rev_growth": 2.975
+      }
+    },
+    {
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
+      "total_mentions": 9,
+      "channel_count": 4,
+      "total_bullish": 5,
+      "total_bearish": 0,
+      "total_neutral": 4,
+      "bull_channels": 3,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 5,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        }
+      ],
+      "fundamentals": {
+        "pe": 1896.8,
+        "fwd_pe": 148.6,
+        "mkt_cap": 254124490752,
+        "currency": "USD",
+        "w52_low": 85.68,
+        "w52_high": 286.99,
+        "price": 246.58,
+        "eps_growth": null,
+        "rev_growth": 0.283
+      }
     },
     {
       "name": "Nebius",
@@ -2210,12 +2327,12 @@
       ],
       "fundamentals": {
         "pe": null,
-        "fwd_pe": -31.2,
-        "mkt_cap": 26540384256,
+        "fwd_pe": -33.2,
+        "mkt_cap": 28252106752,
         "currency": "USD",
         "w52_low": 73.52,
         "w52_high": 299.86,
-        "price": 90.61,
+        "price": 96.46,
         "eps_growth": null,
         "rev_growth": 5.713
       }
@@ -2254,69 +2371,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.1,
+        "pe": 14.2,
         "fwd_pe": 7.9,
-        "mkt_cap": 3169291075584,
+        "mkt_cap": 3174929530880,
         "currency": "USD",
         "w52_low": 124.5,
         "w52_high": 243.37,
-        "price": 131.24,
+        "price": 131.48,
         "eps_growth": 1.077,
         "rev_growth": 1.032
-      }
-    },
-    {
-      "name": "QQQ",
-      "ticker": "QQQ",
-      "total_mentions": 9,
-      "channel_count": 3,
-      "total_bullish": 5,
-      "total_bearish": 2,
-      "total_neutral": 2,
-      "bull_channels": 3,
-      "bear_channels": 0,
-      "neutral_channels": 0,
-      "consensus": "看多共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 7,
-          "bullish": 3,
-          "bearish": 2,
-          "neutral": 2,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        }
-      ],
-      "fundamentals": {
-        "pe": 24.3,
-        "fwd_pe": null,
-        "mkt_cap": null,
-        "currency": "USD",
-        "w52_low": 555.6,
-        "w52_high": 762.86,
-        "price": 645.98,
-        "eps_growth": null,
-        "rev_growth": null
       }
     },
     {
@@ -2397,51 +2460,6 @@
       ]
     },
     {
-      "name": "美超微",
-      "ticker": "SMCI",
-      "total_mentions": 9,
-      "channel_count": 2,
-      "total_bullish": 1,
-      "total_bearish": 4,
-      "total_neutral": 4,
-      "bull_channels": 0,
-      "bear_channels": 1,
-      "neutral_channels": 1,
-      "consensus": "偏空",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 6,
-          "bullish": 0,
-          "bearish": 2,
-          "neutral": 4,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 2,
-          "neutral": 0,
-          "stance": "看空"
-        }
-      ],
-      "fundamentals": {
-        "pe": 4.7,
-        "fwd_pe": 3.2,
-        "mkt_cap": 14559036416,
-        "currency": "USD",
-        "w52_low": 19.48,
-        "w52_high": 51.4,
-        "price": 22.09,
-        "eps_growth": 5.813,
-        "rev_growth": 2.975
-      }
-    },
-    {
       "name": "軟銀",
       "ticker": "9984",
       "total_mentions": 9,
@@ -2475,13 +2493,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.9,
-        "fwd_pe": 11.4,
-        "mkt_cap": 19161067552768,
+        "pe": 14.6,
+        "fwd_pe": 11.2,
+        "mkt_cap": 18807712120832,
         "currency": "JPY",
         "w52_low": 2652.0,
         "w52_high": 9074.0,
-        "price": 3362.0,
+        "price": 3300.0,
         "eps_growth": null,
         "rev_growth": 0.156
       }
@@ -2520,25 +2538,25 @@
         }
       ],
       "fundamentals": {
-        "pe": 13.2,
-        "fwd_pe": 8.9,
-        "mkt_cap": 3054115225600,
+        "pe": 13.1,
+        "fwd_pe": 8.8,
+        "mkt_cap": 3033003720704,
         "currency": "TWD",
         "w52_low": 187.5,
         "w52_high": 314.0,
-        "price": 217.0,
+        "price": 215.5,
         "eps_growth": 0.338,
         "rev_growth": 0.465
       }
     },
     {
-      "name": "Broadcom",
-      "ticker": "AVGO",
+      "name": "Coherent",
+      "ticker": "COHR",
       "total_mentions": 8,
       "channel_count": 3,
-      "total_bullish": 2,
+      "total_bullish": 5,
       "total_bearish": 0,
-      "total_neutral": 6,
+      "total_neutral": 3,
       "bull_channels": 1,
       "bear_channels": 0,
       "neutral_channels": 2,
@@ -2546,71 +2564,17 @@
       "divergence_score": 0.0,
       "channels": [
         {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 4,
+          "bullish": 4,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
           "channel_id": "fomo-newsletter",
           "channel_name": "fomo-newsletter",
-          "mentions": 4,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 4,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 3,
-          "bullish": 2,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 39.4,
-        "fwd_pe": 16.0,
-        "mkt_cap": 1474096922624,
-        "currency": "USD",
-        "w52_low": 278.0,
-        "w52_high": 495.0,
-        "price": 308.8,
-        "eps_growth": 2.153,
-        "rev_growth": 0.855
-      }
-    },
-    {
-      "name": "CrowdStrike",
-      "ticker": "CRWD",
-      "total_mentions": 8,
-      "channel_count": 4,
-      "total_bullish": 5,
-      "total_bearish": 0,
-      "total_neutral": 3,
-      "bull_channels": 3,
-      "bear_channels": 0,
-      "neutral_channels": 1,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 4,
-          "bullish": 3,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
           "mentions": 2,
           "bullish": 0,
           "bearish": 0,
@@ -2618,88 +2582,79 @@
           "stance": "中立"
         },
         {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 2,
           "bullish": 1,
           "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
+          "neutral": 1,
+          "stance": "中立"
         }
       ],
       "fundamentals": {
-        "pe": 2176.4,
-        "fwd_pe": 157.4,
-        "mkt_cap": 269160906752,
+        "pe": 51.8,
+        "fwd_pe": 15.3,
+        "mkt_cap": 47575367680,
         "currency": "USD",
-        "w52_low": 85.68,
-        "w52_high": 286.99,
-        "price": 260.87,
-        "eps_growth": null,
-        "rev_growth": 0.283
+        "w52_low": 160.23,
+        "w52_high": 440.0,
+        "price": 241.55,
+        "eps_growth": 0.601,
+        "rev_growth": 0.499
       }
     },
     {
-      "name": "Salesforce",
-      "ticker": "CRM",
+      "name": "Palo Alto Networks",
+      "ticker": "PANW",
       "total_mentions": 8,
       "channel_count": 3,
-      "total_bullish": 2,
-      "total_bearish": 4,
-      "total_neutral": 2,
-      "bull_channels": 0,
-      "bear_channels": 2,
-      "neutral_channels": 1,
-      "consensus": "偏空",
+      "total_bullish": 3,
+      "total_bearish": 1,
+      "total_neutral": 4,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 6,
-          "bullish": 2,
-          "bearish": 3,
+          "mentions": 5,
+          "bullish": 3,
+          "bearish": 1,
           "neutral": 1,
-          "stance": "看空"
+          "stance": "看多"
         },
         {
           "channel_id": "fomo-newsletter",
           "channel_name": "fomo-newsletter",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
           "neutral": 1,
           "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 1,
-          "neutral": 0,
-          "stance": "看空"
         }
       ],
       "fundamentals": {
-        "pe": 16.3,
-        "fwd_pe": 11.3,
-        "mkt_cap": 145437163520,
+        "pe": 769.9,
+        "fwd_pe": 92.2,
+        "mkt_cap": 372914618368,
         "currency": "USD",
-        "w52_low": 146.32,
-        "w52_high": 269.11,
-        "price": 182.71,
-        "eps_growth": 0.128,
-        "rev_growth": 0.134
+        "w52_low": 139.57,
+        "w52_high": 481.24,
+        "price": 454.22,
+        "eps_growth": 0.213,
+        "rev_growth": 0.392
       }
     },
     {
@@ -2736,15 +2691,69 @@
         }
       ],
       "fundamentals": {
-        "pe": 5.6,
-        "fwd_pe": 2.5,
-        "mkt_cap": 99113074688,
+        "pe": 6.0,
+        "fwd_pe": 2.6,
+        "mkt_cap": 104508801024,
         "currency": "USD",
         "w52_low": 24.94,
         "w52_high": 294.3,
-        "price": 87.07,
+        "price": 91.85,
         "eps_growth": 69.096,
         "rev_growth": 3.779
+      }
+    },
+    {
+      "name": "元大台灣50",
+      "ticker": "0050",
+      "total_mentions": 8,
+      "channel_count": 3,
+      "total_bullish": 4,
+      "total_bearish": 0,
+      "total_neutral": 4,
+      "bull_channels": 2,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 4,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 3,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        }
+      ],
+      "fundamentals": {
+        "pe": 23.7,
+        "fwd_pe": null,
+        "mkt_cap": null,
+        "currency": "TWD",
+        "w52_low": 61.55,
+        "w52_high": 116.6,
+        "price": 90.45,
+        "eps_growth": null,
+        "rev_growth": null
       }
     },
     {
@@ -2815,13 +2824,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 42.7,
-        "fwd_pe": 14.2,
-        "mkt_cap": 1426117492736,
+        "pe": 42.0,
+        "fwd_pe": 13.9,
+        "mkt_cap": 1402826653696,
         "currency": "TWD",
         "w52_low": 1465.0,
         "w52_high": 6470.0,
-        "price": 3980.0,
+        "price": 3915.0,
         "eps_growth": 2.657,
         "rev_growth": 1.421
       }
@@ -2860,13 +2869,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 10.6,
+        "pe": 10.7,
         "fwd_pe": 6.6,
-        "mkt_cap": 10429827072,
+        "mkt_cap": 10426883072,
         "currency": "USD",
         "w52_low": 36.93,
         "w52_high": 60.21,
-        "price": 53.13,
+        "price": 53.12,
         "eps_growth": 12.561,
         "rev_growth": 0.174
       }
@@ -2914,16 +2923,50 @@
         }
       ],
       "fundamentals": {
-        "pe": 33.9,
-        "fwd_pe": 15.5,
-        "mkt_cap": 1112291540992,
+        "pe": 33.5,
+        "fwd_pe": 15.4,
+        "mkt_cap": 1100790759424,
         "currency": "TWD",
         "w52_low": 204.5,
         "w52_high": 1420.0,
-        "price": 677.0,
+        "price": 670.0,
         "eps_growth": 3.418,
         "rev_growth": 0.549
       }
+    },
+    {
+      "name": "費城半導體",
+      "ticker": "SOX",
+      "total_mentions": 8,
+      "channel_count": 2,
+      "total_bullish": 0,
+      "total_bearish": 2,
+      "total_neutral": 6,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 5,
+          "bullish": 0,
+          "bearish": 2,
+          "neutral": 3,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 3,
+          "stance": "中立"
+        }
+      ]
     },
     {
       "name": "超微",
@@ -2959,69 +3002,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 89.6,
-        "fwd_pe": 23.8,
-        "mkt_cap": 693968961536,
+        "pe": 94.4,
+        "fwd_pe": 24.5,
+        "mkt_cap": 713846358016,
         "currency": "USD",
         "w52_low": 188.22,
         "w52_high": 658.52,
-        "price": 419.19,
+        "price": 431.31,
         "eps_growth": 0.938,
         "rev_growth": 0.447
-      }
-    },
-    {
-      "name": "高通",
-      "ticker": "QCOM",
-      "total_mentions": 8,
-      "channel_count": 3,
-      "total_bullish": 1,
-      "total_bearish": 2,
-      "total_neutral": 5,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 3,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 4,
-          "bullish": 1,
-          "bearish": 1,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
-          "bullish": 0,
-          "bearish": 1,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 12.3,
-        "fwd_pe": 12.8,
-        "mkt_cap": 166823706624,
-        "currency": "USD",
-        "w52_low": 121.99,
-        "w52_high": 259.92,
-        "price": 155.91,
-        "eps_growth": null,
-        "rev_growth": -0.084
       }
     },
     {
@@ -3067,15 +3056,69 @@
         }
       ],
       "fundamentals": {
-        "pe": 111.7,
-        "fwd_pe": 34.2,
-        "mkt_cap": 54504316928,
+        "pe": 123.6,
+        "fwd_pe": 36.5,
+        "mkt_cap": 58126110720,
         "currency": "USD",
         "w52_low": 75.7,
         "w52_high": 351.28,
-        "price": 184.35,
+        "price": 196.6,
         "eps_growth": null,
         "rev_growth": 1.381
+      }
+    },
+    {
+      "name": "Broadcom",
+      "ticker": "AVGO",
+      "total_mentions": 7,
+      "channel_count": 3,
+      "total_bullish": 1,
+      "total_bearish": 0,
+      "total_neutral": 6,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 3,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 4,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 4,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 39.7,
+        "fwd_pe": 16.2,
+        "mkt_cap": 1494146220032,
+        "currency": "USD",
+        "w52_low": 278.0,
+        "w52_high": 495.0,
+        "price": 313.0,
+        "eps_growth": 2.153,
+        "rev_growth": 0.855
       }
     },
     {
@@ -3122,68 +3165,14 @@
       ],
       "fundamentals": {
         "pe": 17.2,
-        "fwd_pe": 15.8,
-        "mkt_cap": 244080017408,
+        "fwd_pe": 15.9,
+        "mkt_cap": 245861335040,
         "currency": "USD",
         "w52_low": 56.56,
         "w52_high": 108.95,
-        "price": 59.45,
+        "price": 59.86,
         "eps_growth": 0.475,
         "rev_growth": 0.118
-      }
-    },
-    {
-      "name": "Palo Alto Networks",
-      "ticker": "PANW",
-      "total_mentions": 7,
-      "channel_count": 3,
-      "total_bullish": 3,
-      "total_bearish": 0,
-      "total_neutral": 4,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 4,
-          "bullish": 3,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 833.3,
-        "fwd_pe": 96.5,
-        "mkt_cap": 389962661888,
-        "currency": "USD",
-        "w52_low": 139.57,
-        "w52_high": 478.69,
-        "price": 474.99,
-        "eps_growth": 0.213,
-        "rev_growth": 0.392
       }
     },
     {
@@ -3230,68 +3219,113 @@
       ],
       "fundamentals": {
         "pe": null,
-        "fwd_pe": 2.4,
-        "mkt_cap": 895570138890240,
+        "fwd_pe": 2.3,
+        "mkt_cap": 866658029666304,
         "currency": "KRW",
         "w52_low": 525000.0,
         "w52_high": 2987000.0,
-        "price": 1270000.0,
+        "price": 1229000.0,
         "eps_growth": 2.051,
         "rev_growth": 3.279
       }
     },
     {
-      "name": "元大台灣50",
-      "ticker": "0050",
+      "name": "Salesforce",
+      "ticker": "CRM",
       "total_mentions": 7,
       "channel_count": 3,
-      "total_bullish": 4,
+      "total_bullish": 2,
+      "total_bearish": 3,
+      "total_neutral": 2,
+      "bull_channels": 0,
+      "bear_channels": 1,
+      "neutral_channels": 2,
+      "consensus": "偏空",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 5,
+          "bullish": 2,
+          "bearish": 2,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ],
+      "fundamentals": {
+        "pe": 15.6,
+        "fwd_pe": 11.1,
+        "mkt_cap": 141839237120,
+        "currency": "USD",
+        "w52_low": 146.32,
+        "w52_high": 269.11,
+        "price": 178.19,
+        "eps_growth": 0.128,
+        "rev_growth": 0.134
+      }
+    },
+    {
+      "name": "Zscaler",
+      "ticker": "ZS",
+      "total_mentions": 7,
+      "channel_count": 2,
+      "total_bullish": 6,
       "total_bearish": 0,
-      "total_neutral": 3,
-      "bull_channels": 2,
+      "total_neutral": 1,
+      "bull_channels": 1,
       "bear_channels": 0,
       "neutral_channels": 1,
       "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 3,
-          "bullish": 3,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 3,
-          "stance": "中立"
-        },
-        {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 1,
+          "mentions": 6,
+          "bullish": 6,
           "bearish": 0,
           "neutral": 0,
           "stance": "看多"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
         }
       ],
       "fundamentals": {
-        "pe": 23.9,
-        "fwd_pe": null,
-        "mkt_cap": null,
-        "currency": "TWD",
-        "w52_low": 61.55,
-        "w52_high": 116.6,
-        "price": 91.3,
+        "pe": null,
+        "fwd_pe": 48.3,
+        "mkt_cap": 45089439744,
+        "currency": "USD",
+        "w52_low": 114.62,
+        "w52_high": 309.58,
+        "price": 274.72,
         "eps_growth": null,
-        "rev_growth": null
+        "rev_growth": 0.205
       }
     },
     {
@@ -3328,13 +3362,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 28.4,
+        "pe": 28.3,
         "fwd_pe": 27.3,
-        "mkt_cap": 414617337856,
+        "mkt_cap": 414574346240,
         "currency": "USD",
         "w52_low": 67.27,
         "w52_high": 100.56,
-        "price": 96.39,
+        "price": 96.37,
         "eps_growth": 0.083,
         "rev_growth": 0.074
       }
@@ -3382,13 +3416,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 32.3,
-        "fwd_pe": 17.8,
-        "mkt_cap": 2792359198720,
+        "pe": 31.3,
+        "fwd_pe": 17.3,
+        "mkt_cap": 2701445038080,
         "currency": "TWD",
         "w52_low": 864.0,
         "w52_high": 2585.0,
-        "price": 1075.0,
+        "price": 1040.0,
         "eps_growth": 0.263,
         "rev_growth": 0.311
       }
@@ -3428,38 +3462,166 @@
       ]
     },
     {
-      "name": "費城半導體",
-      "ticker": "SOX",
+      "name": "高通",
+      "ticker": "QCOM",
       "total_mentions": 7,
-      "channel_count": 2,
+      "channel_count": 3,
       "total_bullish": 0,
       "total_bearish": 2,
       "total_neutral": 5,
       "bull_channels": 0,
       "bear_channels": 0,
-      "neutral_channels": 2,
+      "neutral_channels": 3,
       "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 12.4,
+        "fwd_pe": 13.1,
+        "mkt_cap": 169851813888,
+        "currency": "USD",
+        "w52_low": 121.99,
+        "w52_high": 259.92,
+        "price": 158.74,
+        "eps_growth": null,
+        "rev_growth": -0.084
+      }
+    },
+    {
+      "name": "Cloudflare",
+      "ticker": "NET",
+      "total_mentions": 6,
+      "channel_count": 3,
+      "total_bullish": 3,
+      "total_bearish": 0,
+      "total_neutral": 3,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": null,
+        "fwd_pe": 191.9,
+        "mkt_cap": 128544587776,
+        "currency": "USD",
+        "w52_low": 158.83,
+        "w52_high": 389.0,
+        "price": 358.67,
+        "eps_growth": null,
+        "rev_growth": 0.392
+      }
+    },
+    {
+      "name": "Palantir",
+      "ticker": "PLTR",
+      "total_mentions": 6,
+      "channel_count": 3,
+      "total_bullish": 3,
+      "total_bearish": 0,
+      "total_neutral": 3,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 4,
-          "bullish": 0,
-          "bearish": 2,
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 0,
           "neutral": 2,
           "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 3,
+          "mentions": 2,
+          "bullish": 2,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
           "bullish": 0,
           "bearish": 0,
-          "neutral": 3,
+          "neutral": 1,
           "stance": "中立"
         }
-      ]
+      ],
+      "fundamentals": {
+        "pe": 126.5,
+        "fwd_pe": 72.4,
+        "mkt_cap": 447929712640,
+        "currency": "USD",
+        "w52_low": 106.37,
+        "w52_high": 212.94,
+        "price": 185.9,
+        "eps_growth": 1.444,
+        "rev_growth": 0.959
+      }
     },
     {
       "name": "SPY",
@@ -3495,60 +3657,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 21.9,
+        "pe": 22.0,
         "fwd_pe": null,
         "mkt_cap": null,
         "currency": "USD",
         "w52_low": 629.28,
         "w52_high": 781.62,
-        "price": 720.82,
+        "price": 724.12,
         "eps_growth": null,
         "rev_growth": null
-      }
-    },
-    {
-      "name": "Zscaler",
-      "ticker": "ZS",
-      "total_mentions": 6,
-      "channel_count": 2,
-      "total_bullish": 5,
-      "total_bearish": 0,
-      "total_neutral": 1,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 1,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 5,
-          "bullish": 5,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": null,
-        "fwd_pe": 51.1,
-        "mkt_cap": 47696625664,
-        "currency": "USD",
-        "w52_low": 114.62,
-        "w52_high": 309.58,
-        "price": 290.61,
-        "eps_growth": null,
-        "rev_growth": 0.205
       }
     },
     {
@@ -3620,77 +3737,32 @@
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 4,
+          "mentions": 5,
           "bullish": 1,
           "bearish": 1,
-          "neutral": 2,
+          "neutral": 3,
           "stance": "中立"
         },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 2,
+          "mentions": 1,
           "bullish": 0,
           "bearish": 0,
-          "neutral": 2,
+          "neutral": 1,
           "stance": "中立"
         }
       ],
       "fundamentals": {
         "pe": null,
         "fwd_pe": 2.4,
-        "mkt_cap": 1217730468380672,
+        "mkt_cap": 1187775487410176,
         "currency": "KRW",
         "w52_low": 102700.0,
         "w52_high": 374500.0,
-        "price": 187000.0,
-        "eps_growth": 5.258,
+        "price": 182400.0,
+        "eps_growth": 4.584,
         "rev_growth": 1.269
-      }
-    },
-    {
-      "name": "應用材料",
-      "ticker": "AMAT",
-      "total_mentions": 6,
-      "channel_count": 2,
-      "total_bullish": 5,
-      "total_bearish": 1,
-      "total_neutral": 0,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 1,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 4,
-          "bullish": 4,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 2,
-          "bullish": 1,
-          "bearish": 1,
-          "neutral": 0,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 25.1,
-        "fwd_pe": 12.6,
-        "mkt_cap": 250895826944,
-        "currency": "USD",
-        "w52_low": 246.92,
-        "w52_high": 739.67,
-        "price": 316.15,
-        "eps_growth": 0.431,
-        "rev_growth": 0.531
       }
     },
     {
@@ -3727,13 +3799,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.1,
-        "fwd_pe": 9.6,
-        "mkt_cap": 212316946432,
+        "pe": 14.5,
+        "fwd_pe": 10.1,
+        "mkt_cap": 223656673280,
         "currency": "USD",
         "w52_low": 110.22,
         "w52_high": 595.51,
-        "price": 333.85,
+        "price": 351.76,
         "eps_growth": 2.868,
         "rev_growth": 1.034
       }
@@ -3772,13 +3844,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 27.9,
-        "fwd_pe": 15.3,
-        "mkt_cap": 234157096960,
+        "pe": 28.4,
+        "fwd_pe": 15.4,
+        "mkt_cap": 235868471296,
         "currency": "USD",
         "w52_low": 153.6,
         "w52_high": 438.5,
-        "price": 187.54,
+        "price": 188.82,
         "eps_growth": 0.766,
         "rev_growth": 0.544
       }
@@ -3816,69 +3888,6 @@
           "stance": "中立"
         }
       ]
-    },
-    {
-      "name": "英特爾",
-      "ticker": "INTC",
-      "total_mentions": 6,
-      "channel_count": 4,
-      "total_bullish": 1,
-      "total_bearish": 0,
-      "total_neutral": 5,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 4,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 2,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": null,
-        "fwd_pe": 30.6,
-        "mkt_cap": 290438152192,
-        "currency": "USD",
-        "w52_low": 34.95,
-        "w52_high": 142.35,
-        "price": 54.68,
-        "eps_growth": -0.327,
-        "rev_growth": 0.209
-      }
     },
     {
       "name": "ARM",
@@ -3923,13 +3932,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 172.4,
-        "fwd_pe": 48.5,
-        "mkt_cap": 160489308160,
+        "pe": 181.2,
+        "fwd_pe": 50.9,
+        "mkt_cap": 168674803712,
         "currency": "USD",
         "w52_low": 100.02,
         "w52_high": 452.7,
-        "price": 150.18,
+        "price": 157.64,
         "eps_growth": -0.455,
         "rev_growth": 0.271
       }
@@ -3977,69 +3986,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 11.9,
-        "fwd_pe": 8.6,
-        "mkt_cap": 150257041408,
+        "pe": 12.1,
+        "fwd_pe": 8.7,
+        "mkt_cap": 151065411584,
         "currency": "USD",
         "w52_low": 19.89,
         "w52_high": 29.44,
-        "price": 22.3,
+        "price": 22.43,
         "eps_growth": -0.904,
         "rev_growth": 0.053
-      }
-    },
-    {
-      "name": "Cloudflare",
-      "ticker": "NET",
-      "total_mentions": 5,
-      "channel_count": 3,
-      "total_bullish": 2,
-      "total_bearish": 0,
-      "total_neutral": 3,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 2,
-          "bullish": 2,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": null,
-        "fwd_pe": 202.4,
-        "mkt_cap": 135579787264,
-        "currency": "USD",
-        "w52_low": 158.83,
-        "w52_high": 389.0,
-        "price": 378.3,
-        "eps_growth": null,
-        "rev_growth": 0.392
       }
     },
     {
@@ -4119,97 +4074,43 @@
         }
       ],
       "fundamentals": {
-        "pe": 24.4,
-        "fwd_pe": 19.3,
-        "mkt_cap": 3475012845568,
+        "pe": 23.1,
+        "fwd_pe": 19.0,
+        "mkt_cap": 3419019935744,
         "currency": "USD",
         "w52_low": 349.2,
         "w52_high": 559.15,
-        "price": 467.9,
+        "price": 460.44,
         "eps_growth": 0.323,
         "rev_growth": 0.188
       }
     },
     {
-      "name": "Palantir",
-      "ticker": "PLTR",
+      "name": "SanDisk",
+      "ticker": "SNDK",
       "total_mentions": 5,
-      "channel_count": 3,
-      "total_bullish": 2,
-      "total_bearish": 0,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 1,
       "total_neutral": 3,
-      "bull_channels": 1,
+      "bull_channels": 0,
       "bear_channels": 0,
       "neutral_channels": 2,
-      "consensus": "偏多",
+      "consensus": "中立共識",
       "divergence_score": 0.0,
       "channels": [
         {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
+          "mentions": 4,
           "bullish": 1,
-          "bearish": 0,
+          "bearish": 1,
           "neutral": 2,
           "stance": "中立"
         },
         {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        }
-      ],
-      "fundamentals": {
-        "pe": 131.1,
-        "fwd_pe": 71.5,
-        "mkt_cap": 442191020032,
-        "currency": "USD",
-        "w52_low": 106.37,
-        "w52_high": 212.94,
-        "price": 183.52,
-        "eps_growth": 1.444,
-        "rev_growth": 0.959
-      }
-    },
-    {
-      "name": "ServiceNow",
-      "ticker": "NOW",
-      "total_mentions": 5,
-      "channel_count": 2,
-      "total_bullish": 1,
-      "total_bearish": 2,
-      "total_neutral": 2,
-      "bull_channels": 0,
-      "bear_channels": 1,
-      "neutral_channels": 1,
-      "consensus": "偏空",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 4,
-          "bullish": 1,
-          "bearish": 2,
-          "neutral": 1,
-          "stance": "看空"
-        },
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
@@ -4218,15 +4119,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 61.5,
-        "fwd_pe": 17.9,
-        "mkt_cap": 88741904384,
+        "pe": 6.0,
+        "fwd_pe": 2.6,
+        "mkt_cap": 104508801024,
         "currency": "USD",
-        "w52_low": 81.24,
-        "w52_high": 175.0,
-        "price": 85.5,
-        "eps_growth": -0.442,
-        "rev_growth": 0.205
+        "w52_low": 24.94,
+        "w52_high": 294.3,
+        "price": 91.85,
+        "eps_growth": 69.096,
+        "rev_growth": 3.779
       }
     },
     {
@@ -4272,13 +4173,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 129.3,
-        "fwd_pe": 44.2,
-        "mkt_cap": 856330272768,
+        "pe": 135.5,
+        "fwd_pe": 46.3,
+        "mkt_cap": 897203634176,
         "currency": "TWD",
         "w52_low": 1970.0,
         "w52_high": 8750.0,
-        "price": 6390.0,
+        "price": 6695.0,
         "eps_growth": 1.629,
         "rev_growth": 1.177
       }
@@ -4317,15 +4218,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 20.4,
-        "fwd_pe": 11.0,
-        "mkt_cap": 737227571200,
+        "pe": 20.3,
+        "fwd_pe": 10.9,
+        "mkt_cap": 733109026816,
         "currency": "TWD",
         "w52_low": 218.0,
         "w52_high": 1220.0,
-        "price": 358.0,
+        "price": 356.0,
         "eps_growth": 0.884,
         "rev_growth": 0.497
+      }
+    },
+    {
+      "name": "應用材料",
+      "ticker": "AMAT",
+      "total_mentions": 5,
+      "channel_count": 2,
+      "total_bullish": 4,
+      "total_bearish": 1,
+      "total_neutral": 0,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 3,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 25.1,
+        "fwd_pe": 12.8,
+        "mkt_cap": 254363844608,
+        "currency": "USD",
+        "w52_low": 246.92,
+        "w52_high": 739.67,
+        "price": 320.52,
+        "eps_growth": 0.431,
+        "rev_growth": 0.531
       }
     },
     {
@@ -4362,13 +4308,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 32.8,
-        "fwd_pe": 15.9,
-        "mkt_cap": 2375349436416,
+        "pe": 32.1,
+        "fwd_pe": 15.5,
+        "mkt_cap": 2326782803968,
         "currency": "TWD",
         "w52_low": 219.5,
         "w52_high": 765.0,
-        "price": 538.0,
+        "price": 527.0,
         "eps_growth": 1.425,
         "rev_growth": 0.448
       }
@@ -4441,15 +4387,123 @@
         }
       ],
       "fundamentals": {
-        "pe": 12.4,
-        "fwd_pe": 14.9,
-        "mkt_cap": 33576517632,
+        "pe": 12.6,
+        "fwd_pe": 13.1,
+        "mkt_cap": 33890668544,
         "currency": "USD",
         "w52_low": 7.7,
         "w52_high": 28.96,
-        "price": 13.36,
+        "price": 13.48,
         "eps_growth": 0.098,
         "rev_growth": 0.256
+      }
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "total_mentions": 5,
+      "channel_count": 4,
+      "total_bullish": 0,
+      "total_bearish": 0,
+      "total_neutral": 5,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 4,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": null,
+        "fwd_pe": 31.6,
+        "mkt_cap": 300350636032,
+        "currency": "USD",
+        "w52_low": 34.95,
+        "w52_high": 142.35,
+        "price": 56.51,
+        "eps_growth": -0.327,
+        "rev_growth": 0.209
+      }
+    },
+    {
+      "name": "華碩",
+      "ticker": "2357",
+      "total_mentions": 5,
+      "channel_count": 2,
+      "total_bullish": 0,
+      "total_bearish": 2,
+      "total_neutral": 3,
+      "bull_channels": 0,
+      "bear_channels": 1,
+      "neutral_channels": 1,
+      "consensus": "偏空",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 4,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 3,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ],
+      "fundamentals": {
+        "pe": 9.3,
+        "fwd_pe": 9.5,
+        "mkt_cap": 568211603456,
+        "currency": "TWD",
+        "w52_low": 490.0,
+        "w52_high": 1030.0,
+        "price": 765.0,
+        "eps_growth": 1.034,
+        "rev_growth": 0.38
       }
     },
     {
@@ -4486,13 +4540,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 12.8,
-        "fwd_pe": 9.5,
-        "mkt_cap": 214870720512,
+        "pe": 12.9,
+        "fwd_pe": 9.6,
+        "mkt_cap": 217957498880,
         "currency": "USD",
         "w52_low": 80.96,
         "w52_high": 181.1,
-        "price": 86.31,
+        "price": 87.55,
         "eps_growth": 1.965,
         "rev_growth": 0.096
       }
@@ -4531,60 +4585,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 22.6,
+        "pe": 23.1,
         "fwd_pe": null,
         "mkt_cap": null,
         "currency": "USD",
         "w52_low": 94.81,
         "w52_high": 218.65,
-        "price": 130.96,
+        "price": 133.92,
         "eps_growth": null,
         "rev_growth": null
-      }
-    },
-    {
-      "name": "SanDisk",
-      "ticker": "SNDK",
-      "total_mentions": 4,
-      "channel_count": 2,
-      "total_bullish": 1,
-      "total_bearish": 1,
-      "total_neutral": 2,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 1,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 5.6,
-        "fwd_pe": 2.5,
-        "mkt_cap": 99113074688,
-        "currency": "USD",
-        "w52_low": 24.94,
-        "w52_high": 294.3,
-        "price": 87.07,
-        "eps_growth": 69.096,
-        "rev_growth": 3.779
       }
     },
     {
@@ -4630,15 +4639,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 26.2,
-        "fwd_pe": 7.8,
-        "mkt_cap": 114653151232,
+        "pe": 27.3,
+        "fwd_pe": 8.2,
+        "mkt_cap": 120636661760,
         "currency": "USD",
         "w52_low": 274.27,
         "w52_high": 1145.0,
-        "price": 499.44,
+        "price": 525.51,
         "eps_growth": 2.123,
         "rev_growth": 0.61
+      }
+    },
+    {
+      "name": "ServiceNow",
+      "ticker": "NOW",
+      "total_mentions": 4,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 1,
+      "total_neutral": 2,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 1,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 58.6,
+        "fwd_pe": 17.6,
+        "mkt_cap": 87600193536,
+        "currency": "USD",
+        "w52_low": 81.24,
+        "w52_high": 175.0,
+        "price": 84.4,
+        "eps_growth": -0.442,
+        "rev_growth": 0.205
       }
     },
     {
@@ -4684,13 +4738,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 15.9,
-        "fwd_pe": 11.5,
-        "mkt_cap": 175002435584,
+        "pe": 15.7,
+        "fwd_pe": 11.1,
+        "mkt_cap": 168837447680,
         "currency": "USD",
         "w52_low": 143.75,
         "w52_high": 224.75,
-        "price": 165.21,
+        "price": 159.4,
         "eps_growth": 0.336,
         "rev_growth": 0.074
       }
@@ -4738,13 +4792,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 36.7,
+        "pe": 37.5,
         "fwd_pe": 14.2,
-        "mkt_cap": 127455272960,
+        "mkt_cap": 127026479104,
         "currency": "USD",
-        "w52_low": 62.18,
-        "w52_high": 92.01,
-        "price": 62.45,
+        "w52_low": 61.46,
+        "w52_high": 88.75,
+        "price": 62.21,
         "eps_growth": -0.92,
         "rev_growth": 0.096
       }
@@ -4792,13 +4846,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 10.3,
-        "fwd_pe": 7.4,
-        "mkt_cap": 109347307520,
+        "pe": 10.8,
+        "fwd_pe": 7.7,
+        "mkt_cap": 114395062272,
         "currency": "USD",
         "w52_low": 165.47,
         "w52_high": 799.87,
-        "price": 292.12,
+        "price": 305.61,
         "eps_growth": 0.509,
         "rev_growth": 0.555
       }
@@ -4839,12 +4893,12 @@
       "fundamentals": {
         "pe": null,
         "fwd_pe": 2.4,
-        "mkt_cap": 1217730468380672,
+        "mkt_cap": 1187775487410176,
         "currency": "KRW",
         "w52_low": 102700.0,
         "w52_high": 374500.0,
-        "price": 187000.0,
-        "eps_growth": 5.258,
+        "price": 182400.0,
+        "eps_growth": 4.584,
         "rev_growth": 1.269
       }
     },
@@ -4882,15 +4936,69 @@
         }
       ],
       "fundamentals": {
-        "pe": 22.1,
-        "fwd_pe": 14.6,
-        "mkt_cap": 1769054011392,
+        "pe": 22.2,
+        "fwd_pe": 14.5,
+        "mkt_cap": 1762726510592,
         "currency": "USD",
         "w52_low": 275.08,
         "w52_high": 487.47,
-        "price": 341.09,
+        "price": 339.9,
         "eps_growth": 0.687,
         "rev_growth": 0.509
+      }
+    },
+    {
+      "name": "廣達",
+      "ticker": "2382",
+      "total_mentions": 4,
+      "channel_count": 3,
+      "total_bullish": 2,
+      "total_bearish": 0,
+      "total_neutral": 2,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        }
+      ],
+      "fundamentals": {
+        "pe": 12.2,
+        "fwd_pe": 8.5,
+        "mkt_cap": 1100720766976,
+        "currency": "TWD",
+        "w52_low": 247.5,
+        "w52_high": 438.0,
+        "price": 268.5,
+        "eps_growth": 0.642,
+        "rev_growth": 1.252
       }
     },
     {
@@ -4927,13 +5035,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 51.5,
-        "fwd_pe": 14.8,
-        "mkt_cap": 263450083328,
+        "pe": 49.7,
+        "fwd_pe": 14.4,
+        "mkt_cap": 254492770304,
         "currency": "TWD",
         "w52_low": 131.0,
         "w52_high": 1150.0,
-        "price": 500.0,
+        "price": 483.0,
         "eps_growth": 5.203,
         "rev_growth": 0.404
       }
@@ -5006,13 +5114,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 48.2,
-        "fwd_pe": 39.1,
-        "mkt_cap": 999310884864,
+        "pe": 47.4,
+        "fwd_pe": 38.6,
+        "mkt_cap": 986601816064,
         "currency": "USD",
         "w52_low": 102.15,
         "w52_high": 135.16,
-        "price": 126.2,
+        "price": 124.6,
         "eps_growth": -0.195,
         "rev_growth": 0.052
       }
@@ -5051,114 +5159,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 10.9,
-        "fwd_pe": 5.6,
-        "mkt_cap": 545344913408,
+        "pe": 10.7,
+        "fwd_pe": 5.5,
+        "mkt_cap": 533340454912,
         "currency": "TWD",
         "w52_low": 122.5,
         "w52_high": 206.0,
-        "price": 159.0,
+        "price": 155.5,
         "eps_growth": 1.272,
         "rev_growth": 1.024
       }
     },
     {
-      "name": "華碩",
-      "ticker": "2357",
-      "total_mentions": 4,
-      "channel_count": 2,
-      "total_bullish": 0,
-      "total_bearish": 1,
-      "total_neutral": 3,
-      "bull_channels": 0,
-      "bear_channels": 1,
-      "neutral_channels": 1,
-      "consensus": "偏空",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 3,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 3,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 1,
-          "neutral": 0,
-          "stance": "看空"
-        }
-      ],
-      "fundamentals": {
-        "pe": 9.9,
-        "fwd_pe": 9.5,
-        "mkt_cap": 570439892992,
-        "currency": "TWD",
-        "w52_low": 490.0,
-        "w52_high": 1030.0,
-        "price": 768.0,
-        "eps_growth": 1.034,
-        "rev_growth": 0.38
-      }
-    },
-    {
-      "name": "ASML",
-      "ticker": "ASML",
+      "name": "Costco",
+      "ticker": "COST",
       "total_mentions": 3,
-      "channel_count": 3,
-      "total_bullish": 2,
-      "total_bearish": 0,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 1,
       "total_neutral": 1,
-      "bull_channels": 2,
+      "bull_channels": 1,
       "bear_channels": 0,
       "neutral_channels": 1,
       "consensus": "偏多",
       "divergence_score": 0.0,
       "channels": [
         {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
           "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
           "channel_name": "游庭皓的財經皓角",
-          "mentions": 1,
+          "mentions": 2,
           "bullish": 0,
-          "bearish": 0,
+          "bearish": 1,
           "neutral": 1,
           "stance": "中立"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
         }
       ],
       "fundamentals": {
-        "pe": 32.8,
-        "fwd_pe": 20.8,
-        "mkt_cap": 513549828096,
+        "pe": 52.4,
+        "fwd_pe": 42.9,
+        "mkt_cap": 477494050816,
         "currency": "USD",
-        "w52_low": 1010.01,
-        "w52_high": 1999.96,
-        "price": 1332.45,
-        "eps_growth": 1.359,
-        "rev_growth": 0.552
+        "w52_low": 844.06,
+        "w52_high": 1123.67,
+        "price": 1077.55,
+        "eps_growth": 0.15,
+        "rev_growth": 0.111
       }
     },
     {
@@ -5204,15 +5258,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 14.6,
-        "fwd_pe": 10.0,
-        "mkt_cap": 29503660032,
+        "pe": 15.2,
+        "fwd_pe": 10.3,
+        "mkt_cap": 30323599360,
         "currency": "USD",
         "w52_low": 185.34,
         "w52_high": 342.0,
-        "price": 248.82,
+        "price": 255.74,
         "eps_growth": 0.149,
         "rev_growth": 0.119
+      }
+    },
+    {
+      "name": "IBM",
+      "ticker": "IBM",
+      "total_mentions": 3,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 0,
+      "total_neutral": 2,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 22.9,
+        "fwd_pe": 21.6,
+        "mkt_cap": 270975582208,
+        "currency": "USD",
+        "w52_low": 199.19,
+        "w52_high": 332.46,
+        "price": 286.71,
+        "eps_growth": 0.25,
+        "rev_growth": 0.047
       }
     },
     {
@@ -5249,13 +5348,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 9.0,
-        "fwd_pe": 3.3,
-        "mkt_cap": 756870676480,
+        "pe": 10.0,
+        "fwd_pe": 3.6,
+        "mkt_cap": 826215104512,
         "currency": "USD",
         "w52_low": 221.69,
         "w52_high": 1255.0,
-        "price": 666.68,
+        "price": 728.12,
         "eps_growth": 10.595,
         "rev_growth": 3.793
       }
@@ -5294,13 +5393,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 19.6,
+        "pe": 21.0,
         "fwd_pe": null,
         "mkt_cap": null,
         "currency": "USD",
         "w52_low": 24.61,
         "w52_high": 302.0,
-        "price": 32.61,
+        "price": 34.91,
         "eps_growth": null,
         "rev_growth": null
       }
@@ -5339,13 +5438,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 91.1,
-        "fwd_pe": 60.3,
-        "mkt_cap": 190958452736,
+        "pe": 93.2,
+        "fwd_pe": 63.1,
+        "mkt_cap": 200169947136,
         "currency": "USD",
         "w52_low": 94.0,
         "w52_high": 180.88,
-        "price": 148.43,
+        "price": 155.59,
         "eps_growth": 0.795,
         "rev_growth": 0.316
       }
@@ -5436,13 +5535,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 48.2,
-        "fwd_pe": 39.1,
-        "mkt_cap": 999310884864,
+        "pe": 47.4,
+        "fwd_pe": 38.6,
+        "mkt_cap": 986601816064,
         "currency": "USD",
         "w52_low": 102.15,
         "w52_high": 135.16,
-        "price": 126.2,
+        "price": 124.6,
         "eps_growth": -0.195,
         "rev_growth": 0.052
       }
@@ -5481,13 +5580,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 18.2,
+        "pe": 18.1,
         "fwd_pe": null,
         "mkt_cap": null,
         "currency": "USD",
         "w52_low": 39.03,
         "w52_high": 47.8,
-        "price": 43.7,
+        "price": 43.52,
         "eps_growth": null,
         "rev_growth": null
       }
@@ -5603,60 +5702,69 @@
         }
       ],
       "fundamentals": {
-        "pe": 26.2,
-        "fwd_pe": 7.8,
-        "mkt_cap": 114653151232,
+        "pe": 27.3,
+        "fwd_pe": 8.2,
+        "mkt_cap": 120636661760,
         "currency": "USD",
         "w52_low": 274.27,
         "w52_high": 1145.0,
-        "price": 499.44,
+        "price": 525.51,
         "eps_growth": 2.123,
         "rev_growth": 0.61
       }
     },
     {
-      "name": "廣達",
-      "ticker": "2382",
+      "name": "技嘉",
+      "ticker": "2376",
       "total_mentions": 3,
-      "channel_count": 2,
-      "total_bullish": 1,
-      "total_bearish": 0,
-      "total_neutral": 2,
+      "channel_count": 3,
+      "total_bullish": 0,
+      "total_bearish": 3,
+      "total_neutral": 0,
       "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "中立共識",
+      "bear_channels": 3,
+      "neutral_channels": 0,
+      "consensus": "看空共識",
       "divergence_score": 0.0,
       "channels": [
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 2,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
         {
           "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
           "channel_name": "JC 趨勢財經觀點",
           "mentions": 1,
           "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        },
+        {
+          "channel_id": "UC23rnlQU_qE3cec9x709peA",
+          "channel_name": "Gooaye 股癌",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
         }
       ],
       "fundamentals": {
-        "pe": 12.1,
-        "fwd_pe": 8.4,
-        "mkt_cap": 1092521689088,
+        "pe": 7.8,
+        "fwd_pe": 6.2,
+        "mkt_cap": 178172493824,
         "currency": "TWD",
-        "w52_low": 247.5,
-        "w52_high": 438.0,
-        "price": 266.5,
-        "eps_growth": 0.642,
-        "rev_growth": 1.252
+        "w52_low": 206.5,
+        "w52_high": 402.0,
+        "price": 247.5,
+        "eps_growth": 1.618,
+        "rev_growth": 0.944
       }
     },
     {
@@ -5702,13 +5810,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 73.7,
-        "fwd_pe": 31.6,
-        "mkt_cap": 413971054592,
+        "pe": 70.2,
+        "fwd_pe": 30.0,
+        "mkt_cap": 393884860416,
         "currency": "TWD",
         "w52_low": 2025.0,
         "w52_high": 7700.0,
-        "price": 4225.0,
+        "price": 4020.0,
         "eps_growth": 1.113,
         "rev_growth": 0.729
       }
@@ -5883,13 +5991,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 105.5,
-        "fwd_pe": 39.6,
-        "mkt_cap": 168593211392,
+        "pe": 108.0,
+        "fwd_pe": 40.6,
+        "mkt_cap": 172667961344,
         "currency": "TWD",
-        "w52_low": 508.18,
+        "w52_low": 513.64,
         "w52_high": 3600.0,
-        "price": 1655.0,
+        "price": 1695.0,
         "eps_growth": 5.289,
         "rev_growth": 1.826
       }
@@ -5937,16 +6045,50 @@
         }
       ],
       "fundamentals": {
-        "pe": 32.8,
-        "fwd_pe": 20.8,
-        "mkt_cap": 513549828096,
+        "pe": 32.3,
+        "fwd_pe": 20.4,
+        "mkt_cap": 503791091712,
         "currency": "USD",
         "w52_low": 1010.01,
         "w52_high": 1999.96,
-        "price": 1332.45,
+        "price": 1306.91,
         "eps_growth": 1.359,
         "rev_growth": 0.552
       }
+    },
+    {
+      "name": "長鑫存儲",
+      "ticker": null,
+      "total_mentions": 3,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 0,
+      "total_neutral": 2,
+      "bull_channels": 0,
+      "bear_channels": 0,
+      "neutral_channels": 2,
+      "consensus": "中立共識",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 2,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ]
     },
     {
       "name": "高盛",
@@ -5991,13 +6133,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 11.5,
-        "fwd_pe": 10.7,
-        "mkt_cap": 230248693760,
+        "pe": 11.6,
+        "fwd_pe": 10.9,
+        "mkt_cap": 234612703232,
         "currency": "USD",
         "w52_low": 772.74,
         "w52_high": 1153.99,
-        "price": 798.27,
+        "price": 813.4,
         "eps_growth": 0.388,
         "rev_growth": 0.233
       }
@@ -6036,13 +6178,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 23.9,
+        "pe": 23.7,
         "fwd_pe": null,
         "mkt_cap": null,
         "currency": "TWD",
         "w52_low": 61.55,
         "w52_high": 116.6,
-        "price": 91.3,
+        "price": 90.45,
         "eps_growth": null,
         "rev_growth": null
       }
@@ -6081,13 +6223,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 20.7,
-        "fwd_pe": 18.3,
-        "mkt_cap": 68871692288,
+        "pe": 20.8,
+        "fwd_pe": 18.1,
+        "mkt_cap": 68207370240,
         "currency": "USD",
         "w52_low": 112.54,
         "w52_high": 140.58,
-        "price": 126.48,
+        "price": 125.26,
         "eps_growth": 0.193,
         "rev_growth": 0.137
       }
@@ -6127,14 +6269,59 @@
       ],
       "fundamentals": {
         "pe": null,
-        "fwd_pe": 10.1,
-        "mkt_cap": 3083508224,
+        "fwd_pe": 10.8,
+        "mkt_cap": 3289559552,
         "currency": "USD",
         "w52_low": 26.8,
         "w52_high": 233.67,
-        "price": 33.97,
+        "price": 36.28,
         "eps_growth": null,
         "rev_growth": 1.275
+      }
+    },
+    {
+      "name": "ASML",
+      "ticker": "ASML",
+      "total_mentions": 2,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 0,
+      "total_neutral": 1,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        }
+      ],
+      "fundamentals": {
+        "pe": 32.3,
+        "fwd_pe": 20.4,
+        "mkt_cap": 503791091712,
+        "currency": "USD",
+        "w52_low": 1010.01,
+        "w52_high": 1999.96,
+        "price": 1306.91,
+        "eps_growth": 1.359,
+        "rev_growth": 0.552
       }
     },
     {
@@ -6172,12 +6359,12 @@
       ],
       "fundamentals": {
         "pe": 14.9,
-        "fwd_pe": 18.5,
-        "mkt_cap": 3500471746560,
+        "fwd_pe": 18.3,
+        "mkt_cap": 3466723328000,
         "currency": "USD",
         "w52_low": 262.73,
         "w52_high": 408.61,
-        "price": 284.73,
+        "price": 281.99,
         "eps_growth": -0.262,
         "rev_growth": 0.247
       }
@@ -6216,50 +6403,16 @@
         }
       ],
       "fundamentals": {
-        "pe": 172.4,
-        "fwd_pe": 48.5,
-        "mkt_cap": 160489308160,
+        "pe": 181.2,
+        "fwd_pe": 50.9,
+        "mkt_cap": 168674803712,
         "currency": "USD",
         "w52_low": 100.02,
         "w52_high": 452.7,
-        "price": 150.18,
+        "price": 157.64,
         "eps_growth": -0.455,
         "rev_growth": 0.271
       }
-    },
-    {
-      "name": "Berkshire Hathaway",
-      "ticker": "BRK.B",
-      "total_mentions": 2,
-      "channel_count": 2,
-      "total_bullish": 1,
-      "total_bearish": 0,
-      "total_neutral": 1,
-      "bull_channels": 1,
-      "bear_channels": 0,
-      "neutral_channels": 1,
-      "consensus": "偏多",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "stance": "看多"
-        },
-        {
-          "channel_id": "UC23rnlQU_qE3cec9x709peA",
-          "channel_name": "Gooaye 股癌",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ]
     },
     {
       "name": "Cerebras",
@@ -6330,12 +6483,12 @@
       ],
       "fundamentals": {
         "pe": null,
-        "fwd_pe": 38.7,
-        "mkt_cap": 25439793152,
+        "fwd_pe": 44.1,
+        "mkt_cap": 29096175616,
         "currency": "USD",
         "w52_low": 90.32,
-        "w52_high": 284.74,
-        "price": 96.14,
+        "w52_high": 279.44,
+        "price": 109.89,
         "eps_growth": 0.674,
         "rev_growth": -0.342
       }
@@ -6374,15 +6527,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 265.3,
-        "fwd_pe": 59.8,
-        "mkt_cap": 68968153088,
+        "pe": 237.0,
+        "fwd_pe": 57.9,
+        "mkt_cap": 66747744256,
         "currency": "USD",
         "w52_low": 98.01,
         "w52_high": 300.68,
-        "price": 191.03,
+        "price": 184.91,
         "eps_growth": 2.316,
         "rev_growth": 0.352
+      }
+    },
+    {
+      "name": "HACK",
+      "ticker": "HACK",
+      "total_mentions": 2,
+      "channel_count": 2,
+      "total_bullish": 1,
+      "total_bearish": 0,
+      "total_neutral": 1,
+      "bull_channels": 1,
+      "bear_channels": 0,
+      "neutral_channels": 1,
+      "consensus": "偏多",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "stance": "看多"
+        }
+      ],
+      "fundamentals": {
+        "pe": 35.5,
+        "fwd_pe": null,
+        "mkt_cap": null,
+        "currency": "USD",
+        "w52_low": 69.66,
+        "w52_high": 146.48,
+        "price": 140.39,
+        "eps_growth": null,
+        "rev_growth": null
       }
     },
     {
@@ -6419,60 +6617,15 @@
         }
       ],
       "fundamentals": {
-        "pe": 11.9,
-        "fwd_pe": 9.3,
-        "mkt_cap": 27650670592,
+        "pe": 11.6,
+        "fwd_pe": 9.0,
+        "mkt_cap": 26973024256,
         "currency": "USD",
         "w52_low": 17.56,
         "w52_high": 36.23,
-        "price": 31.21,
+        "price": 30.45,
         "eps_growth": 0.005,
         "rev_growth": 0.093
-      }
-    },
-    {
-      "name": "IBM",
-      "ticker": "IBM",
-      "total_mentions": 2,
-      "channel_count": 2,
-      "total_bullish": 0,
-      "total_bearish": 0,
-      "total_neutral": 2,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
-          "channel_name": "JC 趨勢財經觀點",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ],
-      "fundamentals": {
-        "pe": 23.7,
-        "fwd_pe": 21.0,
-        "mkt_cap": 262271025152,
-        "currency": "USD",
-        "w52_low": 199.19,
-        "w52_high": 332.46,
-        "price": 277.5,
-        "eps_growth": 0.25,
-        "rev_growth": 0.047
       }
     },
     {
@@ -6509,13 +6662,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 13.2,
-        "fwd_pe": 12.2,
-        "mkt_cap": 260418732032,
+        "pe": 13.4,
+        "fwd_pe": 12.5,
+        "mkt_cap": 265139126272,
         "currency": "USD",
         "w52_low": 152.8,
         "w52_high": 232.25,
-        "price": 166.61,
+        "price": 169.63,
         "eps_growth": 0.082,
         "rev_growth": 0.108
       }
@@ -6554,13 +6707,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 16.5,
-        "fwd_pe": 25.2,
-        "mkt_cap": 50879254528,
+        "pe": 16.6,
+        "fwd_pe": 25.5,
+        "mkt_cap": 51423174656,
         "currency": "USD",
         "w52_low": 31.97,
         "w52_high": 69.14,
-        "price": 34.26,
+        "price": 34.62,
         "eps_growth": -0.021,
         "rev_growth": -0.043
       }
@@ -6600,12 +6753,12 @@
       ],
       "fundamentals": {
         "pe": 11.1,
-        "fwd_pe": 9.9,
-        "mkt_cap": 48360927232,
+        "fwd_pe": 9.7,
+        "mkt_cap": 47704707072,
         "currency": "USD",
         "w52_low": 38.46,
         "w52_high": 62.82,
-        "price": 58.22,
+        "price": 57.43,
         "eps_growth": -0.038,
         "rev_growth": 0.02
       }
@@ -6712,13 +6865,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 22.8,
-        "fwd_pe": 526.6,
-        "mkt_cap": 80801816576,
+        "pe": 23.0,
+        "fwd_pe": 531.9,
+        "mkt_cap": 81618001920,
         "currency": "TWD",
         "w52_low": 779.0,
         "w52_high": 2540.0,
-        "price": 990.0,
+        "price": 1000.0,
         "eps_growth": 1.307,
         "rev_growth": 0.957
       }
@@ -6757,13 +6910,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 29.2,
-        "fwd_pe": 15.7,
-        "mkt_cap": 1031561281536,
+        "pe": 28.4,
+        "fwd_pe": 15.2,
+        "mkt_cap": 1003947753472,
         "currency": "TWD",
         "w52_low": 1265.0,
         "w52_high": 3700.0,
-        "price": 2615.0,
+        "price": 2545.0,
         "eps_growth": 1.161,
         "rev_growth": 0.518
       }
@@ -6802,13 +6955,13 @@
         }
       ],
       "fundamentals": {
-        "pe": 13.2,
-        "fwd_pe": 8.9,
-        "mkt_cap": 3054115225600,
+        "pe": 13.1,
+        "fwd_pe": 8.8,
+        "mkt_cap": 3033003720704,
         "currency": "TWD",
         "w52_low": 187.5,
         "w52_high": 314.0,
-        "price": 217.0,
+        "price": 215.5,
         "eps_growth": 0.338,
         "rev_growth": 0.465
       }
@@ -6848,6 +7001,40 @@
       ]
     },
     {
+      "name": "愛馬仕",
+      "ticker": "RMS",
+      "total_mentions": 2,
+      "channel_count": 2,
+      "total_bullish": 0,
+      "total_bearish": 1,
+      "total_neutral": 1,
+      "bull_channels": 0,
+      "bear_channels": 1,
+      "neutral_channels": 1,
+      "consensus": "偏空",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+          "channel_name": "游庭皓的財經皓角",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ]
+    },
+    {
       "name": "摩根士丹利",
       "ticker": "MS",
       "total_mentions": 2,
@@ -6881,15 +7068,60 @@
         }
       ],
       "fundamentals": {
-        "pe": 13.2,
-        "fwd_pe": 12.2,
-        "mkt_cap": 260418732032,
+        "pe": 13.4,
+        "fwd_pe": 12.5,
+        "mkt_cap": 265139126272,
         "currency": "USD",
         "w52_low": 152.8,
         "w52_high": 232.25,
-        "price": 166.61,
+        "price": 169.63,
         "eps_growth": 0.082,
         "rev_growth": 0.108
+      }
+    },
+    {
+      "name": "摩根大通",
+      "ticker": "JPM",
+      "total_mentions": 2,
+      "channel_count": 2,
+      "total_bullish": 0,
+      "total_bearish": 1,
+      "total_neutral": 1,
+      "bull_channels": 0,
+      "bear_channels": 1,
+      "neutral_channels": 1,
+      "consensus": "偏空",
+      "divergence_score": 0.0,
+      "channels": [
+        {
+          "channel_id": "fomo-newsletter",
+          "channel_name": "fomo-newsletter",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "stance": "中立"
+        },
+        {
+          "channel_id": "UCdwPn2TO60Ec8QDIFRx50lQ",
+          "channel_name": "JC 趨勢財經觀點",
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 0,
+          "stance": "看空"
+        }
+      ],
+      "fundamentals": {
+        "pe": 13.3,
+        "fwd_pe": 12.2,
+        "mkt_cap": 831232409600,
+        "currency": "USD",
+        "w52_low": 279.1,
+        "w52_high": 366.5,
+        "price": 313.01,
+        "eps_growth": 0.099,
+        "rev_growth": 0.102
       }
     },
     {
@@ -6960,51 +7192,17 @@
         }
       ],
       "fundamentals": {
-        "pe": 17.1,
-        "fwd_pe": 15.0,
-        "mkt_cap": 203455545344,
+        "pe": 17.7,
+        "fwd_pe": 15.6,
+        "mkt_cap": 211106545664,
         "currency": "USD",
         "w52_low": 290.97,
         "w52_high": 387.49,
-        "price": 303.42,
+        "price": 314.82,
         "eps_growth": 0.309,
         "rev_growth": 0.113
       }
-    },
-    {
-      "name": "長鑫存儲",
-      "ticker": null,
-      "total_mentions": 2,
-      "channel_count": 2,
-      "total_bullish": 0,
-      "total_bearish": 0,
-      "total_neutral": 2,
-      "bull_channels": 0,
-      "bear_channels": 0,
-      "neutral_channels": 2,
-      "consensus": "中立共識",
-      "divergence_score": 0.0,
-      "channels": [
-        {
-          "channel_id": "fomo-newsletter",
-          "channel_name": "fomo-newsletter",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        },
-        {
-          "channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
-          "channel_name": "游庭皓的財經皓角",
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "stance": "中立"
-        }
-      ]
     }
   ],
-  "generated_at": "2026-12-08T15:49:08"
+  "generated_at": "2026-12-09T15:31:31"
 }
