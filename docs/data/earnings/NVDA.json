@@ -2,12 +2,11 @@
   "ticker": "NVDA",
   "company_name": "NVIDIA Corporation",
   "currency": "USD",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-12",
   "analysis": "⚠️ Claude 分析失敗：無法從 Chrome 取得登入狀態：[Errno 1] Operation not permitted: '/Users/miroppp/Library/Application Support/Google/Chrome/Local State'\n請確認：\n  1. Chrome 已安裝且曾登入過 claude.ai\n  2. 若 macOS 詢問 Keychain 存取權限，請點選「允許」",
   "charts": {
     "revenue": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -16,15 +15,13 @@
       ],
       "values_m": [
         null,
-        96221.0,
-        81615.0,
-        68127.0,
-        57006.0,
-        46743.0
+        null,
+        null,
+        null,
+        null
       ],
       "yoy_pct": [
         null,
-        105.9,
         null,
         null,
         null,
@@ -33,7 +30,6 @@
     },
     "eps": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -41,15 +37,13 @@
         "25Q3"
       ],
       "values": [
-        2.7,
-        2.46,
-        2.39,
-        1.76,
-        1.3,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "yoy_pct": [
-        107.7,
         null,
         null,
         null,
@@ -59,7 +53,6 @@
     },
     "margins": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -68,32 +61,28 @@
       ],
       "gross": [
         null,
-        75.0,
-        74.9,
-        75.0,
-        73.4,
-        72.4
+        null,
+        null,
+        null,
+        null
       ],
       "operating": [
         null,
-        66.2,
-        65.6,
-        65.0,
-        63.2,
-        60.8
+        null,
+        null,
+        null,
+        null
       ],
       "net": [
         null,
-        62.0,
-        71.5,
-        63.1,
-        56.0,
-        56.5
+        null,
+        null,
+        null,
+        null
       ]
     },
     "fcf": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -101,7 +90,6 @@
         "25Q3"
       ],
       "values_m": [
-        null,
         21400.0,
         48587.0,
         34904.0,

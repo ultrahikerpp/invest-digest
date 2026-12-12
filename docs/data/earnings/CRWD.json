@@ -2,12 +2,11 @@
   "ticker": "CRWD",
   "company_name": "CrowdStrike Holdings, Inc.",
   "currency": "USD",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-12",
   "analysis": "⚠️ Claude 分析失敗：無法從 Chrome 取得登入狀態：[Errno 1] Operation not permitted: '/Users/miroppp/Library/Application Support/Google/Chrome/Local State'\n請確認：\n  1. Chrome 已安裝且曾登入過 claude.ai\n  2. 若 macOS 詢問 Keychain 存取權限，請點選「允許」",
   "charts": {
     "revenue": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -16,15 +15,13 @@
       ],
       "values_m": [
         null,
-        1470.9,
-        1385.6,
-        1305.4,
-        1234.2,
-        1169.0
+        null,
+        null,
+        null,
+        null
       ],
       "yoy_pct": [
         null,
-        25.8,
         null,
         null,
         null,
@@ -33,7 +30,6 @@
     },
     "eps": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -41,15 +37,13 @@
         "25Q3"
       ],
       "values": [
-        0.02,
-        0.01,
-        0.03,
-        0.04,
-        -0.04,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "yoy_pct": [
-        157.1,
         null,
         null,
         null,
@@ -59,7 +53,6 @@
     },
     "margins": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -68,32 +61,28 @@
       ],
       "gross": [
         null,
-        74.6,
-        75.3,
-        76.1,
-        75.1,
-        73.6
+        null,
+        null,
+        null,
+        null
       ],
       "operating": [
         null,
-        -2.3,
-        -2.2,
-        1.1,
-        -5.6,
-        -9.0
+        null,
+        null,
+        null,
+        null
       ],
       "net": [
         null,
-        0.4,
-        2.0,
-        4.5,
-        -2.8,
-        -6.0
+        null,
+        null,
+        null,
+        null
       ]
     },
     "fcf": {
       "labels": [
-        "26Q4",
         "26Q3",
         "26Q2",
         "26Q1",
@@ -101,7 +90,6 @@
         "25Q3"
       ],
       "values_m": [
-        null,
         376.3,
         470.7,
         378.1,
