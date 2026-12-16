@@ -242,6 +242,15 @@ def _get_db():
     return conn
 
 
+def _browser_failure_reason(summary_body: str) -> str | None:
+    """Browser providers return a placeholder body instead of raising on failure.
+    Return the failure reason if summary_body is that placeholder, else None."""
+    marker = "瀏覽器摘要失敗："
+    if marker not in summary_body:
+        return None
+    return summary_body.split(marker, 1)[-1].split("\n", 1)[0]
+
+
 def _is_processed(conn, video_id: str) -> bool:
     row = conn.execute("SELECT id FROM episodes WHERE video_id=?", (video_id,)).fetchone()
     return row is not None
@@ -403,6 +412,10 @@ def _run_newsletter_channel(conn, nl: dict, worker, provider: str = "claude") ->
         except AIGenerationError as e:
             print(f"  ❌ 摘要生成失敗，略過此篇（下次 run 會重試）：{e}")
             continue
+        reason = _browser_failure_reason(summary_body)
+        if reason is not None:
+            print(f"  ❌ 摘要生成失敗，略過此篇（下次 run 會重試）：{reason}")
+            continue
 
         # Build source link (Substack URL if available)
         source_link = item.get("substack_url", "")
@@ -527,6 +540,9 @@ def cmd_run(channel_id: str | None = None, provider: str = "claude"):
                     summary_style=ch.get("summary_style"),
                     host_name=ch.get("host_name"),
                 )
+                reason = _browser_failure_reason(summary_body)
+                if reason is not None:
+                    raise AIGenerationError(reason)
             except AIGenerationError as e:
                 print(f"  ❌ 摘要生成失敗，略過此集（下次 run 會重試）：{e}")
                 consecutive_fails += 1
@@ -969,9 +985,8 @@ def cmd_retry(video_id: str, provider: str = "claude"):
         print(f"❌ 摘要生成失敗：{e}")
         conn.close()
         return
-    # Browser providers return a placeholder body instead of raising.
-    if "瀏覽器摘要失敗" in summary_body:
-        reason = summary_body.split("瀏覽器摘要失敗：", 1)[-1].split("\n", 1)[0]
+    reason = _browser_failure_reason(summary_body)
+    if reason is not None:
         print(f"❌ 摘要生成失敗，保留原摘要：{reason}")
         conn.close()
         return
