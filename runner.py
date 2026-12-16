@@ -969,6 +969,12 @@ def cmd_retry(video_id: str, provider: str = "claude"):
         print(f"❌ 摘要生成失敗：{e}")
         conn.close()
         return
+    # Browser providers return a placeholder body instead of raising.
+    if "瀏覽器摘要失敗" in summary_body:
+        reason = summary_body.split("瀏覽器摘要失敗：", 1)[-1].split("\n", 1)[0]
+        print(f"❌ 摘要生成失敗，保留原摘要：{reason}")
+        conn.close()
+        return
 
     now = datetime.now().strftime("%Y-%m-%d")
     frontmatter = (
