@@ -97,3 +97,14 @@ def test_download_audio_raises_when_every_client_fails(monkeypatch, tmp_path):
     import pytest
     with pytest.raises(DownloadError):
         worker._download_audio("video-1", tmp_path)
+
+
+def test_ytdlp_js_challenge_solver_is_a_declared_dependency():
+    """Without the yt-dlp-ejs solver scripts, yt-dlp can't solve YouTube's
+    "n" JS challenge: format URLs stay undecoded and the download gets HTTP 403
+    on every client (2026-12, EP723). requirements.txt must pull the solver in."""
+    import importlib.util
+
+    requirements = (Path(__file__).resolve().parents[1] / "requirements.txt").read_text()
+    assert "yt-dlp[default]" in requirements or "yt-dlp-ejs" in requirements
+    assert importlib.util.find_spec("yt_dlp_ejs") is not None
