@@ -5,6 +5,7 @@ channel_id: UCdwPn2TO60Ec8QDIFRx50lQ
 channel_name: JC 趨勢財經觀點
 published: 2026-12-22
 processed: 2026-12-23
+hashtags: #AI晶片出口管制 #半導體設備 #Anthropic #核電 #雲端巨頭 #JC趨勢財經觀點
 industries: 美股, 半導體, AI
 ---
 

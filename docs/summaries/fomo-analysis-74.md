@@ -7,6 +7,7 @@ source_type: newsletter
 source_url: https://www.fomosoc.com/p/ai-ai-74cybersecurity
 published: 2026-12-23
 processed: 2026-12-23
+hashtags: #資安 #CrowdStrike #PaloAltoNetworks #AI代理 #資安併購潮 #FOMO研究院
 industries: 美股, 科技, AI
 ---
 

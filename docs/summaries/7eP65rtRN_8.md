@@ -5,6 +5,7 @@ channel_id: UC23rnlQU_qE3cec9x709peA
 channel_name: Gooaye 股癌
 published: 2026-12-23
 processed: 2026-12-23
+hashtags: #Anthropic #資安 #網通晶片 #開源模型 #垂直整合 #Gooaye股癌
 industries: AI, 半導體, 台股
 ---
 
@@ -21,7 +22,7 @@ industries: AI, 半導體, 台股
 - 聽眾 QA：資安硬體資金動向、投資新手書單
 
 ## 一、持股 Anthropic 但信仰低
-**年底營收恐落空**：美國社群掀起「decode」（逐字稿原文）退訂潮。研調原估 Anthropic 年底 ARR 達 90～95B，公司更預期 100 多 B，他判斷有機會 miss。
+**年底營收恐落空**：美國社群掀起「declaude」退訂潮。研調原估 Anthropic 年底 ARR 達 90～95B，公司更預期 100 多 B，他判斷有機會 miss。
 
 **不喜歡仍得持有**：要選 frontier labs 只有 Anthropic，如同半導體上漲時不能沒有台積電。投資不爭對錯，但因信仰低，他設下多道嚴格的移動停利，狀況不對就離場。
 
@@ -48,7 +49,7 @@ industries: AI, 半導體, 台股
 **籌碼未必穩定**：主委認為 CPE 與晶片位階還算可以，沒有炒作到很誇張；但買盤可能只是缺乏選項才進場，拉不動就會狂丟。小散戶參與尚可，部位達兩三百張者要留意賣出時砸到自己。
 
 ## 四、AI 支出不減反增
-**改訂 Grok 年費**：他停掉 Claude 訂閱，但 AI 支出持續增加，改買 Grok（逐字稿原文「Grogg」）的 Ultra 年費方案，約台幣 6～7 萬元。產品有替代選項，他才能因理念不合而拒用 Anthropic。
+**改訂 Grok 年費**：他停掉 Claude 訂閱，但 AI 支出持續增加，改買 Grok的 Ultra 年費方案，約台幣 6～7 萬元。產品有替代選項，他才能因理念不合而拒用 Anthropic。
 
 **用專業測準度**：先拿自己極熟悉的領域考模型，確認騙不了自己，再問未知領域。他以酒單測試，Grok 能依庫存與偏好推敲出精準答案，不像剛畢業的助理只會搜尋後照搬。
 
@@ -76,7 +77,7 @@ industries: AI, 半導體, 台股
 - 塔雷伯的兩本著作（上集已提過）。
 - Howard Marks 的書淺顯易懂，容易進入狀況。
 - 想開始選股，推薦 Peter Lynch 的書。
-- 他曾跟單 Peter Lynch 買進「Carol Prakter」（逐字稿原文），最後變成壁紙，但仍肯定對方教會他很多。
+- 他曾跟單 Peter Lynch 買進「Carol Prakter」，最後變成壁紙，但仍肯定對方教會他很多。
 
 ## 投資心法
 - 長期故事成立，不代表連漲數根後仍適合進場，價格與預估數字都要檢視。
@@ -88,8 +89,8 @@ industries: AI, 半導體, 台股
 - 低潮除了運氣，也常源於過去的心態與錯誤判斷，應從現在立刻改善。
 
 ## 提及標的
-- **美國公司／股票**：Anthropic、NVIDIA、Marvell、Google（Gemini）、Microsoft、Cisco、NBIS（Nebius）、「Carol Prakter」（逐字稿原文）
-- **其他 AI 公司與產品**：OpenAI、Hugging Face、Grok（逐字稿原文「Grogg」）
+- **美國公司／股票**：Anthropic、NVIDIA、Marvell、Google（Gemini）、Microsoft、Cisco、NBIS（Nebius）、「Carol Prakter」
+- **其他 AI 公司與產品**：OpenAI、Hugging Face、Grok
 - **台股**：台積電、瑞昱、達發
 - **產業／題材**：衛星、資安、PQC（後量子密碼）、CPE、網通設備、網通晶片、資服與 SI、IPC、半導體、記憶體、軟體／SaaS、Neocloud、AI 大型語言模型、VR／AR
 - **市場／指數**：美股、台股、費城半導體指數、台灣電子類股、成長股、價值股

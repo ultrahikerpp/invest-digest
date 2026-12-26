@@ -127,9 +127,9 @@ GRID（First Trust NASDAQ Clean Edge智慧電網基礎設施指數ETF）
 
 GE Vernova
 
-伊頓（E-DON，逐字稿原文Eaton）
+伊頓（Eaton）
 
-Vertiv（逐字稿原文VERGIF）
+Vertiv
 
 廣達服務（Quanta Services）
 
