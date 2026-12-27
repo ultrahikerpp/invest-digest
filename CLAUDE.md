@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 # Install dependencies
 ./venv/bin/python -m pip install -r requirements.txt
 
-# Fetch new episodes, transcribe, and summarize → sends review notification email
+# Fetch new episodes, transcribe, and summarize → sends review notification email; also emails pending subscribers their confirmation link
 ./venv/bin/python runner.py run
 
 # Fetch a single channel only
@@ -76,7 +76,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Production = https://ultrahikerpp.github.io/invest-digest/ (GitHub Pages, `main` /docs). Any push to `main` that changes docs/ publishes it.
 - The repo is PUBLIC. Everything under docs/ is also served on the site.
 - No staging environment. Local preview only.
-- Supabase holds real subscribers. `deploy`, `approve`, `reprocess` (it ends with `approve`), `weekly-digest`, `send-confirmations` can email them.
+- Supabase holds real subscribers. These commands can email them: `deploy`, `approve`, `reprocess` (it ends with `approve`), `weekly-digest`, `send-confirmations`, `run` (it ends with `send-confirmations`, with or without `--channel`), and `refresh-earnings --deploy` (it ends with `deploy`).
+- Local commands use production directly. `runner.py` reads the Supabase and Gmail settings from `.env`, or from the environment when `.env` does not define them. There is no development Supabase project.
 - `GMAIL_APP_PASSWORD` in `.env` is the production sender credential.
 
 ## Architecture
