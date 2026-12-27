@@ -71,6 +71,14 @@ cd docs && python3 -m http.server 8000
 
 **API Key setup:** Copy `.env.example` to `.env` and set `GMAIL_APP_PASSWORD`. The `.env` file is gitignored and never committed.
 
+## Production
+
+- Production = https://ultrahikerpp.github.io/invest-digest/ (GitHub Pages, `main` /docs). Any push to `main` that changes docs/ publishes it.
+- The repo is PUBLIC. Everything under docs/ is also served on the site.
+- No staging environment. Local preview only.
+- Supabase holds real subscribers. `deploy`, `approve`, `weekly-digest`, `send-confirmations` can email them.
+- `GMAIL_APP_PASSWORD` in `.env` is the production sender credential.
+
 ## Architecture
 
 Local-only Python scripts + GitHub Pages static site. No web server required.
