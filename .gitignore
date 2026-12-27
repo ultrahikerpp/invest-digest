@@ -37,6 +37,9 @@
 # Allow tests
 !tests/
 !tests/*.py
+# Private: tests for local-only Gooaye archive scripts
+tests/test_import_gooaye_archive.py
+tests/test_manifest_gooaye_archive.py
 
 # Allow core scripts and config
 !runner.py
