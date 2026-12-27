@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey?logo=apple)](README.md)
 [![Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-blue?logo=github)](https://ultrahikerpp.github.io/invest-digest/)
 
-每天自動抓取訂閱頻道的最新影片與投資電子報，透過 Whisper 轉錄逐字稿（YouTube）或直接讀取郵件全文（電子報）、Claude AI 整理成結構化投資重點摘要與字卡，並部署為 GitHub Pages 靜態網站供瀏覽器查看。
+執行 `run` 後，自動抓取訂閱頻道的最新影片與投資電子報，透過 Whisper 轉錄逐字稿（YouTube）或直接讀取郵件全文（電子報）、Claude AI 整理成結構化投資重點摘要；人工確認後執行 `approve`，產生字卡並部署為 GitHub Pages 靜態網站供瀏覽器查看。
 
 ---
 
@@ -37,7 +37,8 @@
 ### 1. 安裝依賴套件
 
 ```bash
-pip3 install -r requirements.txt
+python3 -m venv venv
+./venv/bin/python -m pip install -r requirements.txt
 ```
 
 ### 2. 設定環境變數
@@ -354,7 +355,7 @@ investment-digest/
     ├── transcripts/       # Whisper 逐字稿（本機，不上傳）
     ├── cards/             # PNG 字卡（本機，不上傳）
     ├── videos/            # MP4 影片（本機，不上傳）
-    └── runner.log         # 每日批次執行 log
+    └── runner.log         # 排程執行 log
 ```
 
 ---
