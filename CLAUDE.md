@@ -96,7 +96,7 @@ Local-only Python scripts + GitHub Pages static site. No web server required.
 - **`worker.py`** — Core functions imported by `runner.py`:
   1. `get_latest_videos(channel_id)` — YouTube RSS feed
   2. `get_youtube_transcript(video_id)` — Downloads audio + Whisper transcription
-  3. `generate_summary(transcript, title)` — delegates to `claude_browser`
+  3. `generate_summary(transcript, title)` — delegates to `ai_provider`, which picks the module for `--provider`
   4. `send_notification_email(subject, body)` — Gmail SMTP
 
 - **`claude_browser.py`** — Claude AI via browser automation (Playwright + Chrome cookies):
@@ -111,7 +111,7 @@ Local-only Python scripts + GitHub Pages static site. No web server required.
 
 ### Static Site (`docs/`)
 
-- **`docs/index.html`** — Vanilla JS SPA for GitHub Pages. Fetches `data/episodes.json` and `summaries/*.md` statically. Hash routing (`#/channel/<id>`). No backend calls.
+- **`docs/index.html`** — Vanilla JS SPA for GitHub Pages. Fetches `data/episodes.json` and `summaries/*.md` statically. Hash routing (`#/channel/<id>`). Content is static; the browser also calls Supabase REST (subscribe / confirm / unsubscribe, config in `data/subscribe_config.json`) and GoatCounter (view counts).
 - **`docs/data/episodes.json`** — Generated episode index (by `build_site.py`)
 - **`docs/summaries/*.md`** — Copied summary files
 
@@ -140,7 +140,7 @@ processed: 2026-02-27
 
 - **No web server**: Static GitHub Pages site; all data pre-generated at build time.
 - **No YouTube Data API key**: RSS feeds for video listing.
-- **No Gemini/OpenAI API**: Uses Claude.ai web UI via Playwright browser automation; reads Chrome's local session cookies.
+- **No paid AI API keys**: AI calls use an existing login, either a web UI (claude.ai / chatgpt.com via Playwright and Chrome's session cookies) or a local CLI (`claude -p` / `codex exec`), chosen with `--provider`.
 - **Summaries as files**: Markdown files are the source of truth; `episodes.json` is derived.
 - **Two-phase workflow**: `run` → `pending_review`; `approve` → `done` + auto-deploy.
 - **Status tracking via SQLite**: `data/subscriptions.db` tracks `pending_review` / `done` per episode.

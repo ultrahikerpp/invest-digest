@@ -295,9 +295,9 @@ cd docs && python3 -m http.server 8000
 
 ---
 
-## 設定每日自動批次執行（Crontab）
+## 設定自動排程（Crontab）
 
-每天早上 8:30 自動執行 `run`，9:00 發送通知，log 寫入 `data/runner.log`：
+只有財報更新使用排程：每週六早上 10:00 執行，log 寫入 `data/runner.log`。`run` 與 `weekly-digest` 由人工執行。
 
 ```bash
 # 開啟 crontab 編輯器
@@ -307,8 +307,7 @@ crontab -e
 加入以下這行（請將路徑替換成實際專案路徑）：
 
 ```
-30 8 * * * cd /path/to/investment-digest && ./venv/bin/python runner.py run >> data/runner.log 2>&1
-0  9 * * * cd /path/to/investment-digest && ./venv/bin/python runner.py notify >> data/runner.log 2>&1
+0 10 * * 6 cd /path/to/investment-digest && ./venv/bin/python runner.py refresh-earnings --deploy >> data/runner.log 2>&1
 ```
 
 查看執行 log：
