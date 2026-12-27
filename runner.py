@@ -1386,13 +1386,17 @@ def cmd_send_confirmations() -> None:
         return
 
     print(f"找到 {len(pending)} 位待確認訂閱者")
+    # This command also runs in a GitHub Actions workflow of a public repo, so
+    # its output is readable by anyone. Name subscribers by id, never by email
+    # address, and print only the error type: an SMTP error message can
+    # contain the address.
     for s in pending:
         try:
             sub.send_confirmation_email(s["email"], str(s["confirm_token"]))
             sub.mark_confirmation_sent(str(s["id"]))
-            print(f"  ✉ 確認信已寄出 → {s['email']}")
+            print(f"  ✉ 確認信已寄出 → 訂閱者 {s['id']}")
         except Exception as e:
-            print(f"  ❌ 確認信寄送失敗 {s['email']}：{e}")
+            print(f"  ❌ 確認信寄送失敗 訂閱者 {s['id']}：{type(e).__name__}")
 
 
 # ── Weekly digest command ─────────────────────────────────

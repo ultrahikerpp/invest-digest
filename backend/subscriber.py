@@ -38,8 +38,13 @@ def _url(path: str) -> str:
     return f"{base}{path}"
 
 
+# The live site. Used when SITE_BASE_URL is not set, so links in emails never
+# point at an address that does not exist.
+DEFAULT_SITE_BASE = "https://ultrahikerpp.github.io/invest-digest"
+
+
 def _site_base() -> str:
-    return _read_env("SITE_BASE_URL").rstrip("/") or "https://yocoppp.github.io/investment-digest"
+    return _read_env("SITE_BASE_URL").rstrip("/") or DEFAULT_SITE_BASE
 
 
 # ── Supabase queries ──────────────────────────────────────
