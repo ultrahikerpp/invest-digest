@@ -6,61 +6,61 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 # Install dependencies
-pip3 install -r requirements.txt
+./venv/bin/python -m pip install -r requirements.txt
 
 # Fetch new episodes, transcribe, and summarize → sends review notification email
-python3 runner.py run
+./venv/bin/python runner.py run
 
 # Fetch a single channel only
-python3 runner.py run --channel <channel_id>
+./venv/bin/python runner.py run --channel <channel_id>
 
 # Approve all pending episodes: hashtags + cards + video + auto-deploy
-python3 runner.py approve
+./venv/bin/python runner.py approve
 
 # Re-generate ALL episode summaries with current prompt, then approve + deploy
-python3 runner.py reprocess
-python3 runner.py reprocess --channel <channel_id>   # single channel only (also scopes the auto-approve)
-python3 runner.py reprocess --channel <channel_id> --limit <n>  # cap episodes regenerated this run; re-run to continue
+./venv/bin/python runner.py reprocess
+./venv/bin/python runner.py reprocess --channel <channel_id>   # single channel only (also scopes the auto-approve)
+./venv/bin/python runner.py reprocess --channel <channel_id> --limit <n>  # cap episodes regenerated this run; re-run to continue
 
 # Regenerate the static site (docs/)
-python3 runner.py build
+./venv/bin/python runner.py build
 
 # Build + commit + push to GitHub Pages; also emails subscribers if this ISO week's weekly digest article exists and hasn't been sent yet
-python3 runner.py deploy
+./venv/bin/python runner.py deploy
 
 # Generate PNG cards for a video
-python3 runner.py cards <video_id>
+./venv/bin/python runner.py cards <video_id>
 
 # Generate MP4 video from cards
-python3 runner.py video <video_id>
+./venv/bin/python runner.py video <video_id>
 
 # One-time Claude browser login setup (run before first use)
-python3 runner.py setup-browser
+./venv/bin/python runner.py setup-browser
 
 # Use ChatGPT instead of Claude for any AI-calling command (default is claude)
-python3 runner.py run --provider chatgpt
-python3 runner.py setup-browser --provider chatgpt   # one-time chatgpt.com login check
+./venv/bin/python runner.py run --provider chatgpt
+./venv/bin/python runner.py setup-browser --provider chatgpt   # one-time chatgpt.com login check
 
 # Use the local Claude Code CLI (`claude -p`) instead of browser automation — no Chrome cookies / DOM selectors.
 # Uses Claude Code's login + quota; every failure raises (nothing is saved as a summary). Card points use JSON Schema + 1 retry.
-python3 runner.py run --provider claude-cli
-python3 runner.py setup-browser --provider claude-cli   # checks `claude auth status`
+./venv/bin/python runner.py run --provider claude-cli
+./venv/bin/python runner.py setup-browser --provider claude-cli   # checks `claude auth status`
 
 # Same idea with the Codex CLI (`codex exec`); needs `codex login` once. Runs in a throwaway HOME/CODEX_HOME (only a copy of auth.json; a refreshed token is synced back).
-python3 runner.py run --provider codex-cli
-python3 runner.py setup-browser --provider codex-cli    # checks `codex login status`
+./venv/bin/python runner.py run --provider codex-cli
+./venv/bin/python runner.py setup-browser --provider codex-cli    # checks `codex login status`
 
 # Smart refresh all earnings in earnings_watchlist.json (skip if fresh, update numbers if same quarter, full refresh if new quarter)
-python3 runner.py refresh-earnings
-python3 runner.py refresh-earnings --deploy  # refresh + build + deploy
-python3 runner.py refresh-earnings --force   # force full refresh for all tickers
+./venv/bin/python runner.py refresh-earnings
+./venv/bin/python runner.py refresh-earnings --deploy  # refresh + build + deploy
+./venv/bin/python runner.py refresh-earnings --force   # force full refresh for all tickers
 
 # Synthesize cross-channel weekly digest from past 7 days and save for review (does NOT email — run `deploy` once it's reviewed)
-python3 runner.py weekly
-python3 runner.py weekly-digest   # send the subscriber email directly, without regenerating the digest article
+./venv/bin/python runner.py weekly
+./venv/bin/python runner.py weekly-digest   # send the subscriber email directly, without regenerating the digest article
 
 # Preview static site locally
-cd docs && python3 -m http.server 8000
+./venv/bin/python -m http.server 8000 -d docs
 
 # Crontab (only the Saturday 10am earnings refresh; `run` and `weekly-digest` are run by hand)
 # 0 10 * * 6 cd /path/to/investment-digest && ./venv/bin/python runner.py refresh-earnings --deploy >> data/runner.log 2>&1
